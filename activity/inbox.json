@@ -2372,9 +2372,9 @@
     "author": "zshebjtzs",
     "number": 36,
     "merged": true,
-    "review_status": "featured",
-    "featured": true,
-    "review_note": "AI 战略局面评估升级，体现策略评估与决策架构演进。"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "阶段 C 的动态权重与空间评分层已在后续 PR #35 中收敛移除；保留为架构演进记录，不作为当前 AI 架构代表成果。"
   },
   {
     "id": "event:28165649192",
