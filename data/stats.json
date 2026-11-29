@@ -1,39 +1,31 @@
 {
   "schema_version": 1,
   "username": "zshebjtzs",
-  "generated_at": "2026-11-27T02:08:40.079359+00:00",
+  "generated_at": "2026-11-29T11:00:27.291173+00:00",
   "source": "GitHub REST and GraphQL APIs; public data only",
   "metrics": {
-    "total_commits": 433,
-    "total_pull_requests": 53,
+    "total_commits": 708,
+    "total_pull_requests": 56,
     "total_issues": 8,
     "public_repositories": 6,
     "stars": 21,
     "forks": 3,
     "followers": 3,
-    "yearly_contributions": 489
+    "yearly_contributions": 768
   },
   "languages": {
-    "JavaScript": 687302,
+    "JavaScript": 877564,
     "Vue": 248648,
+    "CSS": 70028,
     "TypeScript": 67606,
-    "Python": 56256,
+    "Python": 56854,
     "PowerShell": 31422,
-    "C++": 19937,
-    "HTML": 17826,
-    "CSS": 16772
+    "HTML": 20504,
+    "C++": 19937
   },
   "contributions": {
-    "total": 489,
+    "total": 768,
     "days": [
-      {
-        "date": "2025-11-28",
-        "count": 0
-      },
-      {
-        "date": "2025-11-29",
-        "count": 0
-      },
       {
         "date": "2025-11-30",
         "count": 0
@@ -1472,11 +1464,11 @@
       },
       {
         "date": "2026-11-24",
-        "count": 3
+        "count": 234
       },
       {
         "date": "2026-11-25",
-        "count": 0
+        "count": 5
       },
       {
         "date": "2026-11-26",
@@ -1484,6 +1476,14 @@
       },
       {
         "date": "2026-11-27",
+        "count": 37
+      },
+      {
+        "date": "2026-11-28",
+        "count": 6
+      },
+      {
+        "date": "2026-11-29",
         "count": 36
       }
     ]
