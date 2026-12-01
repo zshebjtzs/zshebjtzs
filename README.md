@@ -69,7 +69,7 @@
 
 ## GitHub 活动
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stats/overview.light.svg"/><img src="./assets/stats/overview.dark.svg" alt="GitHub 公开活动统计：提交、仓库、Stars 和 Pull Requests" width="100%"/></picture></p><p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stats/languages.light.svg"/><img src="./assets/stats/languages.dark.svg" alt="按代码体积分布的主要编程语言" width="100%"/></picture></p><p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stats/contributions.light.svg"/><img src="./assets/stats/contributions.dark.svg" alt="最近 365 天 GitHub 贡献热力图" width="100%"/></picture></p><p align="center"><sub>数据来自 GitHub REST / GraphQL API，定期缓存；提交数使用 GitHub 公开 Commit Search 统计。更新于 2026-11-29。</sub></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stats/overview.light.svg"/><img src="./assets/stats/overview.dark.svg" alt="GitHub 公开活动统计：提交、仓库、Stars 和 Pull Requests" width="100%"/></picture></p><p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stats/languages.light.svg"/><img src="./assets/stats/languages.dark.svg" alt="按代码体积分布的主要编程语言" width="100%"/></picture></p><p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stats/contributions.light.svg"/><img src="./assets/stats/contributions.dark.svg" alt="最近 365 天 GitHub 贡献热力图" width="100%"/></picture></p><p align="center"><sub>数据来自 GitHub REST / GraphQL API，定期缓存；提交数使用 GitHub 公开 Commit Search 统计。更新于 2026-12-01。</sub></p>
 
 <hr/>
 
