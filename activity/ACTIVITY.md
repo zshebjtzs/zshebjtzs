@@ -2,6 +2,46 @@
 
 仅收录已审核记录。
 
+## 2026-11-29 — [Tree Grow Game v1.6.0](https://github.com/zshebjtzs/tree-grow-game/releases/tag/v1.6.0)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+TreeGrow v1.6.0 正式版本发布，集中改进 AI 战术分析、主动进攻、多回合战略评估、结构性防守与风险判断，并包含搜索和状态评估方面的修复。
+
+> 按用户决定普通归档。作为正式版本历史保留，不占个人主页精选位。
+
+## 2026-11-29 — [准备 TreeGrow v1.7.0 正式发行](https://github.com/zshebjtzs/tree-grow-game/pull/42)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+为 TreeGrow v1.7.0 准备正式发行：更新 package.json 版本号与发行说明，整理双方独立控制、可配置地图与 Seed、全局主题切换等版本内容，并规划 CI、Windows 桌面构建、GitHub Pages 和 Draft Release 验证。PR 已合并。
+
+> 按用户决定普通归档。保留版本准备与发行工程记录，不占个人主页精选位。
+
+## 2026-11-29 — [吸收社区 Fork 的优秀功能设计](https://github.com/zshebjtzs/tree-grow-game/pull/41)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+集中整合来自社区 Fork 的功能设计，包括红蓝双方独立控制方式、AI 难度配置、地图区域数量与随机种子配置、可复现地图生成，以及全局浅色/深色主题；同时适配对局流程、存档兼容和回放元数据。
+
+> 按用户决定普通归档。保留社区设计吸收与功能整合的工程记录，不占个人主页精选位。
+
+## 2026-11-29 — [[TreeGrow 2.0] Neural AI development](https://github.com/zshebjtzs/tree-grow-game/pull/45)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+TreeGrow 2.0 神经网络与混合搜索系统的长期集成开发。已完成数据契约、固定局面集、采集与校验、数据切分导出，以及 Python/PyTorch 训练环境、数据加载器和异构图特征编码器；MLP baseline 与历史存档标签采集流程已实现。当前仍处于 Draft / 进行中：尚未完成真实存档数据验证，尚未开始模型训练，未生成 checkpoint，模型推理与正式运行时接入也尚未开始。相关 CI 已有成功记录。
+
+> 按用户确认列为进行中精选。技术价值在于将 TreeGrow 2.0 神经网络工作拆分为数据契约、数据集管线、图特征编码、训练环境与基线等可验证阶段；明确标注模型尚未训练、尚未接入正式运行时，不将基础设施进展表述为已交付 AI。
+
+## 2026-11-28 — [【文档】更新 README，反映当前游戏与 AI 架构](https://github.com/zshebjtzs/tree-grow-game/pull/38)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+更新 TreeGrow 项目文档入口与语言版本：新增完整英文 README 和中英文互链，更新中文 README 的技术栈、开发、构建、部署、发行与项目结构说明，并将 Windows 桌面宿主文档翻译为简体中文。改动范围限于 Markdown 文档。
+
+> 按用户决定普通归档。保留双语文档与项目说明维护记录，不占个人主页精选位。
+
 ## 2026-11-24 — [[AI] 阶段 C：升级战略局面评估](https://github.com/zshebjtzs/tree-grow-game/pull/36)
 
 **仓库：** zshebjtzs/tree-grow-game
