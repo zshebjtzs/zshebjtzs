@@ -13,7 +13,9 @@
     "author": "zshebjtzs",
     "number": 45,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "featured",
+    "review_note": "按用户确认列为进行中精选。技术价值在于将 TreeGrow 2.0 神经网络工作拆分为数据契约、数据集管线、图特征编码、训练环境与基线等可验证阶段；明确标注模型尚未训练、尚未接入正式运行时，不将基础设施进展表述为已交付 AI。",
+    "featured": true
   },
   {
     "id": "PR_kwDOTzbhR88AAAABS3NYEg",
@@ -45,7 +47,9 @@
     "author": "zshebjtzs",
     "number": 42,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "review_note": "按用户决定普通归档。保留版本准备与发行工程记录，不占个人主页精选位。",
+    "featured": false
   },
   {
     "id": "PR_kwDOTzbhR88AAAABSqy-IQ",
@@ -61,7 +65,9 @@
     "author": "zshebjtzs",
     "number": 41,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "review_note": "按用户决定普通归档。保留社区设计吸收与功能整合的工程记录，不占个人主页精选位。",
+    "featured": false
   },
   {
     "id": "event:21618034097",
@@ -70,12 +76,14 @@
     "created_at": "2026-11-29T03:56:59Z",
     "updated_at": "2026-11-29T03:56:59Z",
     "author": "zshebjtzs",
-    "review_status": "pending",
+    "review_status": "archived",
     "type": "release",
     "title": "Tree Grow Game v1.6.0",
     "description": "# TreeGrow v1.6.0\r\n\r\n本次版本主要围绕 **AI 决策能力、战术分析、结构性防守和搜索性能** 进行了一系列改进，同时修复了若干 AI 决策与状态评估问题。\r\n\r\n## 核心更新\r\n\r\n### 1. AI 战术分析与主动进攻\r\n\r\n- 增强多行动组合战术分析，支持对连续行动及其后续影响进行评估。\r\n- 完善强制胜利、物质收益、防守反击和战术诱导等战术识别能力。\r\n- 引入 Offensive Strategy Analyzer，增强 AI 对主动进攻机会的识别与判断。\r\n- 加入多回合战略评估，使 AI 不再局限于短期收益，而是能够考虑后续局面变化。\r\n- 改善优势局中的进攻倾向，减少错失防线突破与连锁进攻机会的情况。\r\n- 改善劣势局中的反击决策，增强主动寻找局面转机的能力。\r\n\r\n### 2. 战略局面评估\r\n\r\n- 完善扩张前沿、区域控制、围困和多根协同等战略因素的评估。\r\n- 加强根节点安全性与受攻击压力的分析。\r\n- 引入更完善的局面阶段识别机制。\r\n- 根据局面变化动态调整进攻、防守与扩张的评价权重。\r\n\r\n### 3. AI 结构性防守与风险判断\r\n\r",
     "status": "published",
-    "url": "https://github.com/zshebjtzs/tree-grow-game/releases/tag/v1.6.0"
+    "url": "https://github.com/zshebjtzs/tree-grow-game/releases/tag/v1.6.0",
+    "review_note": "按用户决定普通归档。作为正式版本历史保留，不占个人主页精选位。",
+    "featured": false
   },
   {
     "id": "PR_kwDOTzbhR88AAAABSmXM_Q",
@@ -91,7 +99,9 @@
     "author": "zshebjtzs",
     "number": 38,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "review_note": "按用户决定普通归档。保留双语文档与项目说明维护记录，不占个人主页精选位。",
+    "featured": false
   },
   {
     "id": "PR_kwDOTzbhR88AAAABRdJysw",
