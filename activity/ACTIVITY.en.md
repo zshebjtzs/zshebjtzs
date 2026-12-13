@@ -2,7 +2,7 @@
 
 Only reviewed records are included.
 
-## 2026-12-13 — [【M3.19】考点承办历史与执行准备快照](https://github.com/zshebjtzs/OI-association-simulator/pull/94)
+## 2026-12-13 — [M3.19: Site hosting history and execution-readiness snapshots](https://github.com/zshebjtzs/OI-association-simulator/pull/94)
 
 **Repository:** zshebjtzs/OI-association-simulator
 
@@ -26,7 +26,7 @@ Reworks the live-match and replay screens into a map-centered workspace with col
 
 > Archived: a substantial UI and interaction refactor with CI and Windows smoke-test evidence. Preserved as a develop-2.0 milestone without implying a main-branch release.
 
-## 2026-12-12 — [M3.15: 建立国家队培养与 IOI 派队闭环](https://github.com/zshebjtzs/OI-association-simulator/pull/89)
+## 2026-12-12 — [M3.15: National-team development and IOI delegation workflow](https://github.com/zshebjtzs/OI-association-simulator/pull/89)
 
 **Repository:** zshebjtzs/OI-association-simulator
 
