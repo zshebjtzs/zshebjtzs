@@ -10,6 +10,7 @@ on:
       - "scripts/**"
       - "requirements.txt"
       - ".github/workflows/publish-profile.yml"
+      - ".github/workflows/validate-profile.yml"
   push:
     branches: [main]
     paths:
@@ -19,8 +20,10 @@ on:
       - "scripts/**"
       - "requirements.txt"
       - ".github/workflows/publish-profile.yml"
+      - ".github/workflows/validate-profile.yml"
+      - ".github/workflows/collect-activity.yml"
   schedule:
-    - cron: "17 4 * * 2"
+    - cron: "17 4 * * *"
   workflow_dispatch:
 
 permissions:
@@ -51,12 +54,15 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: zshebjtzs
         run: python scripts/collect_stats.py
-      - name: Validate reviewed data
+      - name: Validate reviewed source data
         run: python scripts/validate_data.py
       - name: Generate visual components
         run: python scripts/generate_visuals.py
-      - name: Generate bilingual profile
+      - name: Generate bilingual profile and activity archive
         run: python scripts/generate_profile.py
+      - name: Verify publication freshness and completeness
+        if: github.event_name != 'pull_request'
+        run: python scripts/validate_publication.py
       - name: Commit generated files
         if: github.event_name != 'pull_request'
         uses: stefanzweifel/git-auto-commit-action@v5
