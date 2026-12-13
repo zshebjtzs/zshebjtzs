@@ -2,7 +2,7 @@ name: Collect activity candidates
 
 on:
   schedule:
-    - cron: "23 3 * * 1"
+    - cron: "23 3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -31,6 +31,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: zshebjtzs
         run: |
+          python -m py_compile scripts/*.py
           python scripts/collect_activity.py
           python scripts/normalize_activity.py
       - name: Open or update review pull request
