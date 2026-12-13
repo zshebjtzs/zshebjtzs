@@ -268,6 +268,7 @@ def build_page(lang, identity, focus, projects, records, milestones, stack, temp
     featured = sorted([p for p in projects if p.get("visibility") == "featured"], key=lambda p: p.get("order", 999))
     others = sorted([p for p in projects if p.get("visibility") == "other"], key=lambda p: p.get("order", 999))
     contributions = [a for a in records if a.get("type") in {"pull_request", "issue", "review"}]
+    contributions.sort(key=lambda a: a.get("date") or a.get("updated_at") or "", reverse=True)
     highlights = [a for a in records if a.get("review_status") == "featured"]
     highlights.sort(key=lambda a: a.get("date") or a.get("updated_at") or "", reverse=True)
     milestone_items = sorted(milestones, key=lambda x: x.get("date", ""), reverse=True)
