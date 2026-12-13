@@ -1,6 +1,90 @@
 {
   "activities": [
     {
+      "id": "PR_kwDOWHsYes8AAAABWcjaLg",
+      "date": "2026-12-13",
+      "type": "pull_request",
+      "repository": "zshebjtzs/OI-association-simulator",
+      "title": "【M3.19】考点承办历史与执行准备快照",
+      "url": "https://github.com/zshebjtzs/OI-association-simulator/pull/94",
+      "description": "为赛事报告冻结逐考点执行准备快照，记录身份、运营、可靠性、人员、设备与场地保障事实；新增考点承办历史查询，区分 completed、degraded、not-held，并在区域考点档案中展示承办统计、最近报告及保障明细。SaveFile v32→v33 迁移只为旧报告补空快照，不反推历史事实；后续档案变化也不会回写历史报告。PR 已合并至 main。",
+      "description_en": "Freezes a per-site execution-readiness snapshot in each event report, covering identity, operations, reliability, staffing, equipment, and venue support. Adds historical site lookup that distinguishes completed, degraded, and not-held events, links past site records to reports, and displays hosting history in regional site profiles. The SaveFile v32→v33 migration adds empty snapshots to old reports only; it does not reconstruct historical facts, and later profile changes do not rewrite past reports. Merged into main.",
+      "review_status": "archived",
+      "featured": false,
+      "review_note": "普通归档：是区域考点系统的重要纵向完善，但属于既有经营系统的专项能力扩展，暂不占主页精选位。",
+      "review_note_en": "Archived: a meaningful extension of the regional site-management system, but a focused capability increment rather than a top-level profile highlight."
+    },
+    {
+      "id": "PR_kwDOTzbhR88AAAABWcApFw",
+      "date": "2026-12-13",
+      "type": "pull_request",
+      "repository": "zshebjtzs/tree-grow-game",
+      "title": "feat: add configurable chess clock",
+      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/99",
+      "description": "为对局加入可配置棋钟，整合计时模式、持久化时钟状态以及存档/回放校验，并修复运行时小数毫秒余额在持久化边界上的序列化问题。npm test、构建、Pages 构建验证、回放存档性能基线、AI 决策耗时基线和浏览器手动验收均通过。PR 合并至 develop-2.0，尚未合并至 main。",
+      "description_en": "Adds configurable chess clocks to matches, integrating clock modes, persisted timer state, and save/replay validation. It also fixes serialization of fractional runtime milliseconds at the persistence boundary. npm test, build, Pages verification, replay-save performance baseline, AI decision-time baseline, and manual browser acceptance all passed. Merged into develop-2.0, not main.",
+      "review_status": "archived",
+      "featured": false,
+      "review_note": "普通归档：对局体验与持久化链路的完整功能增量，具备自动化及手动验收证据；目前位于 develop-2.0。",
+      "review_note_en": "Archived: a complete gameplay and persistence feature with automated and manual acceptance evidence; currently in develop-2.0."
+    },
+    {
+      "id": "PR_kwDOTzbhR88AAAABWcgzHg",
+      "date": "2026-12-13",
+      "type": "pull_request",
+      "repository": "zshebjtzs/tree-grow-game",
+      "title": "feat: reorganize match and replay workspace layout",
+      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/101",
+      "description": "重构实时对局与回放工作区：采用以地图为中心的三栏布局，加入可折叠/拖动调整的侧栏、持久化布局偏好、上下文 HUD、回放缩放控制和自适应紧凑布局；同时支持键盘/指针调整及触屏平移、双指缩放。CI 与 Windows Smoke Test 均通过。PR 合并至 develop-2.0，尚未合并至 main；未修改游戏规则或 AI 行为。",
+      "description_en": "Reworks the live-match and replay screens into a map-centered workspace with collapsible, resizable sidebars, persistent layout preferences, a contextual HUD, replay zoom controls, and adaptive compact layouts. Adds pointer/keyboard resizing and touch pan/pinch gestures while preserving single-finger game interaction. CI and the Windows smoke test passed. Merged into develop-2.0, not main; game rules and AI behavior were unchanged.",
+      "review_status": "archived",
+      "featured": false,
+      "review_note": "普通归档：较大规模的 UI/交互工程改造，有 CI 与 Windows 冒烟测试证据；作为 develop-2.0 阶段性成果保留，不提前表述为主分支发行。",
+      "review_note_en": "Archived: a substantial UI and interaction refactor with CI and Windows smoke-test evidence. Preserved as a develop-2.0 milestone without implying a main-branch release."
+    },
+    {
+      "id": "PR_kwDOWHsYes8AAAABWU9m2w",
+      "date": "2026-12-12",
+      "type": "pull_request",
+      "repository": "zshebjtzs/OI-association-simulator",
+      "title": "M3.15: 建立国家队培养与 IOI 派队闭环",
+      "url": "https://github.com/zshebjtzs/OI-association-simulator/pull/89",
+      "description": "新增版本化国家队培养周期，绑定上一赛季已完成的 NOI 正式赛与赛后报告；将国家集训队组建、冬季集训营出席、后续训练完成、国家队选拔与 IOI 派队串成有约束的流程。资格仅接受正式 NOI 报名且有参赛结果的高中选手，夏令营体验路线明确排除；各阶段通过状态校验、跨记录引用校验和 SaveFile v29 迁移保证一致性。系统不引入自动排名、分数线、未经确认的名额限制或 IOI 表现预测。PR 已合并至 main。",
+      "description_en": "Adds a versioned national-team development cycle bound to the completed formal NOI instance and postmortem report from the preceding season. It connects explicit training-team formation, January winter-camp attendance, subsequent training completion, final national-team selection, and IOI delegation with cross-stage validation. Eligibility is restricted to senior-high participants with formal NOI registration and recorded participation; the summer-camp experience route is excluded. SaveFile v29 migration adds an empty cycle list without inferring historical outcomes. The workflow deliberately avoids unverified quotas, ranking, score thresholds, and performance prediction. Merged into main.",
+      "review_status": "featured",
+      "featured": true,
+      "review_note": "权重评估后精选：工程交付、领域建模与跨阶段约束均有明确成果；将国家队培养和 IOI 派队从概念推进为可追溯的持久化业务闭环。主分支已合并，桌面端专项验收仍未完成。",
+      "review_note_en": "Featured after weighted review: a substantial domain-modeling and delivery milestone that turns national-team development and IOI delegation into a persistent, auditable workflow with explicit eligibility and cross-stage constraints. Merged into the default branch; dedicated desktop acceptance remains outstanding."
+    },
+    {
+      "id": "PR_kwDOTzbhR88AAAABWUqOrQ",
+      "date": "2026-12-12",
+      "type": "pull_request",
+      "repository": "zshebjtzs/tree-grow-game",
+      "title": "[AI 2.0] Assemble immutable save-history batches into cumulative datasets",
+      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/97",
+      "description": "新增不可变历史存档批次的确定性整合流程，将多个批次组装为可供现有质量分析、数据切分和审计工具直接使用的 Schema v1 数据集。整合前校验批次清单、文件哈希、样本有效性与身份；一致的重复样本可去重，内容冲突则硬性拒绝，并保留来源批次与数据溯源。该 PR 合并至长期开发分支 feature/neural-ai，不代表模型已经训练或接入正式运行时。",
+      "description_en": "Adds deterministic assembly of immutable save-history batches into a cumulative Schema v1 dataset for the existing quality analyzer, split exporter, and split auditor. It verifies batch manifests, file hashes, sample validity and identity; consistent duplicate sample IDs can be deduplicated, while conflicting content is rejected. Provenance is preserved for every source batch. Merged into the long-lived feature/neural-ai branch; this is a dataset-pipeline milestone, not evidence of model training or runtime integration.",
+      "review_status": "archived",
+      "featured": false,
+      "review_note": "普通归档：神经网络 AI 数据管线的实质性进展，但合并目标是 feature/neural-ai，且尚未进入模型训练与运行时接入阶段。",
+      "review_note_en": "Archived: a substantive neural-AI data-pipeline increment, merged into feature/neural-ai. Model training and runtime integration have not yet begun."
+    },
+    {
+      "id": "PR_kwDOTzbhR88AAAABWW6lQg",
+      "date": "2026-12-12",
+      "type": "pull_request",
+      "repository": "zshebjtzs/tree-grow-game",
+      "title": "feat: add global settings",
+      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/98",
+      "description": "为开始界面、对局和回放加入统一的全局设置入口；通过版本化 SettingsManager 在 localStorage 中持久化主题、动画、音效和音量设置，并支持旧主题偏好迁移、JSON 导入/导出及恢复默认值。设置变化可同步应用于对局与回放。单元测试、构建和 Pages 构建验证通过；PR 合并至 develop-2.0，尚未合并至 main，且未进行浏览器手动回归。",
+      "description_en": "Adds a shared global settings dialog across the start, match, and replay screens. A versioned SettingsManager persists theme, animation, sound, and volume preferences in localStorage, migrates the legacy theme value, and supports validated JSON import/export and reset. Settings are applied consistently to live matches and replay. Unit tests, build, and Pages verification passed. Merged into develop-2.0, not main; manual browser regression was not performed.",
+      "review_status": "archived",
+      "featured": false,
+      "review_note": "普通归档：完成度较高的通用设置系统，验证覆盖自动化测试与构建；仍处于 develop-2.0 集成分支。",
+      "review_note_en": "Archived: a well-scoped global settings system with automated test and build evidence; currently integrated into develop-2.0 rather than main."
+    },
+    {
       "id": "PR_kwDOWHsYes8AAAABUvSjbw",
       "date": "2026-12-08",
       "type": "pull_request",
@@ -11,18 +95,6 @@
       "review_status": "featured",
       "featured": true,
       "review_note": "Balanced 策略下精选：这是从领域系统到可操作产品的关键工程里程碑，形成端到端可玩闭环并有明确 CI 证据。描述限定为已验证的 Web 流程；Windows/Tauri 桌面验收尚未完成。"
-    },
-    {
-      "id": "PR_kwDOTzbhR88AAAABSmXM_Q",
-      "date": "2026-11-28",
-      "type": "pull_request",
-      "repository": "zshebjtzs/tree-grow-game",
-      "title": "【文档】更新 README，反映当前游戏与 AI 架构",
-      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/38",
-      "description": "更新 TreeGrow 项目文档入口与语言版本：新增完整英文 README 和中英文互链，更新中文 README 的技术栈、开发、构建、部署、发行与项目结构说明，并将 Windows 桌面宿主文档翻译为简体中文。改动范围限于 Markdown 文档。",
-      "review_status": "archived",
-      "featured": false,
-      "review_note": "按用户决定普通归档。保留双语文档与项目说明维护记录，不占个人主页精选位。"
     },
     {
       "id": "event:21618034097",
@@ -73,6 +145,18 @@
       "review_note": "按用户确认列为进行中精选。技术价值在于将 TreeGrow 2.0 神经网络工作拆分为数据契约、数据集管线、图特征编码、训练环境与基线等可验证阶段；明确标注模型尚未训练、尚未接入正式运行时，不将基础设施进展表述为已交付 AI。"
     },
     {
+      "id": "PR_kwDOTzbhR88AAAABSmXM_Q",
+      "date": "2026-11-28",
+      "type": "pull_request",
+      "repository": "zshebjtzs/tree-grow-game",
+      "title": "【文档】更新 README，反映当前游戏与 AI 架构",
+      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/38",
+      "description": "更新 TreeGrow 项目文档入口与语言版本：新增完整英文 README 和中英文互链，更新中文 README 的技术栈、开发、构建、部署、发行与项目结构说明，并将 Windows 桌面宿主文档翻译为简体中文。改动范围限于 Markdown 文档。",
+      "review_status": "archived",
+      "featured": false,
+      "review_note": "按用户决定普通归档。保留双语文档与项目说明维护记录，不占个人主页精选位。"
+    },
+    {
       "id": "PR_kwDOTzbhR88AAAABRdiiiQ",
       "date": "2026-11-24",
       "type": "pull_request",
@@ -93,6 +177,17 @@
       "description": "## 目标\n\n恢复并提升 TreeGrow AI 的实际决策质量。最终标准不是搜索速度或深度，而是 AI 能否在保持有效进攻的同时，避免因贪图局部收益而暴露根节点、丢失关键分支或遭受不合理的级联摧毁。\n\n## 本轮确认的核心问题\n\n历史 Expert 对局中，AI 曾从未保护的根节点扩张到可被直接攻击的区域，玩家下一手攻击该节点后，AI 的根节点随级联一并被摧毁。\n\n当前决策协调器还存在一个直接相关的逻辑缺陷：当局面没有“对手下一手立即获胜”的威胁时，即使结构分析已经发现某个行动会导致根节点损失，也只调整候选排序；随后协调器又强制保留全部候选，使结构风险无法成为真正的防守约束。\n\n## 已完成的决策修复\n\n### 1. 进攻与防守统一决策\n\n- 每个候选行动都使用真实规则引擎枚举并模拟对手回应。\n- 即使当前局面存在立即基地威胁，也继续检查候选行动之后的根节点和级联风险，避免“化解基地威胁，却把根节点送给对手”。\n- 完整验证后，如果存在安全替代行动，则排除会导致对手立即获胜、根节点损失或严重级联损失的高风险行动。\n- 普通单节点损失仍交给 Minimax 权衡，不把所有进攻风险都硬性禁止。\n- 只有当严重级联损失至少为 2 个非根节点时，才触发级联硬约束；风险来自同一个真实对手回应，不混合互斥回应的损失。\n- 如果防守分析因预算或 deadline 不完整，保留全部合法候选，不把未验证分支当成安全或危险结论。\n\n### 2. 战术优先级修正\n\n- 立即获胜仍是最高优先级。\n- 两回合强制胜势证明在结构约束之前执行，并检查完整合法候选集；已经证明的胜势不会被位置安全过滤误删。\n- 结构防守约束之后，强制物质收益和延伸战术仍只作为排序提示，最终行动由统一搜索决定。\n\n### 3. 决策可观测性\n\n- 增加 `structuralRiskDetected` 和 `structuralDefense` 统计。\n- 新增 `structural-defense-priority` 决策原因及中文解释，能够区分“搜索自然选了安全行动”和“完整对手回应验证后排除了结构性高风险行动”。\n\n### 4. 固定局面回归\n\n- 新增真实 TreeGrow 规则下的 root-branch-cut 局面：同样攻击 area 8，从未生长的根发起会允许对手攻击并摧毁根；从已建立的安全分支发起则不会暴露根。\n- 六个难度（beginner / easy / medium / advanced / hard / expert）均通过该局面的端到端回归测试。\n- 另有单元测试覆盖：没有当前基地威胁时的根损失、存在当前基地威胁时仍保护根、根数相同时避免严重级联、分析不完整时保留候选、强制胜势优先于结构过滤。\n\n## 搜索与性能工程\n\n- 保留统一固定权重评价、Minimax / PVS、迭代加深和置换表。\n- `GameState` 按稳定节点 ID 维护索引；`getNode(id)` 为 O(1)，生长、克隆、存档恢复、级联删除同步维护。\n- 搜索状态克隆减少临时节点对象与默认子数组分配；节点数组仍是权威迭代顺序。\n- 根候选评价复用、评分分配优化和统一 deadline 保留。\n- 六个难度共用规则、评价权重和战术逻辑，只调整计算预算。\n\n## 自动化验证\n\n最新提交：`0d9b9866e40d30bbcaec296bb648ea15a7c862b9`\n\n- 单元测试：**324/324 通过**。\n- CI：通过，包含 `npm run build`、GitHub Pages 构建验证、AI baseline comparison 和 Replay 性能基准。\n- Windows Desktop Build：通过，包含前端测试、原生宿主编译、便携目录组装及 WebView2 页面 / Module Worker smoke test。\n- 固定局面兼容比较：6 个局面 × Hard / Expert 共 12 组；**10/12 与 PR base 选择相同**。仅 `root-chain-defense` 两组行动不同，候选行动合法，旧版单步静态评分排名第 1、分差为 0；搜索深度从 base 的 7 / 8 提升到 9 / 10。该差异仍需结合真人对局判断，不能直接认定为棋力提升。\n- 新增 `root-branch-cut`：Hard / Expert 均与 base 选择同一安全行动（parent #11 -> area 8）；该行动在旧版单步静态评分中仅排第 3，候选决策原因明确为 `structural-defense-priority`。\n- `root-branch-cut` 基准耗时：Hard 约 29 ms、Expert 约 37 ms；`root-chain-defense`：Hard 约 205 ms、Expert 约 248 ms，均低于各自目标预算。\n- 50 区域安静局面 PVS p95：Hard **67.9 ms**、深度 9；Expert **99.2 ms**、深度 10。跨 CI 环境存在波动，当前没有宣称整体性能有显著提升。\n\n## 验收边界\n\n固定局面和自动化测试只能证明已覆盖的决策约束正确，不能证明整体实战棋力已经完全恢复。尚未取得当前版本的真人实战结果。\n\n按照此前约定，未运行 AI-vs-AI、自我对弈或锦标赛；真人实战仍是最终验收依据。\n\n## 合并状态\n\n本 PR 已于 2026-11-28 合并至 `main`。",
       "review_status": "featured",
       "review_note": "AI 决策架构的纠偏与收敛：将真实规则引擎模拟的对手回应纳入候选审查，明确根节点损失与严重级联损失约束，并补齐固定局面回归、预算与 deadline 控制。324/324 单测、CI 和 Windows 桌面构建通过；这不等于实战棋力已验证。"
+    },
+    {
+      "id": "external-issue:tangyixiao/CSP-2026#71",
+      "date": "2026-11-23",
+      "type": "issue",
+      "repository": "tangyixiao/CSP-2026",
+      "title": "建议：扩展为统一的 CCF 信息学竞赛资料归档平台",
+      "url": "https://github.com/tangyixiao/CSP-2026/issues/71",
+      "description": "提出将单一赛事资料归档项目抽象为统一 CCF 信息学竞赛资料归档平台的架构建议，涵盖通用平台核心、赛事独立数据模块与跨赛事索引。",
+      "review_status": "archived",
+      "review_note": "外部仓库的架构设计提案，具有技术讨论价值；Issue 仍开放，作为外部贡献归档，不列为已完成成果。"
     },
     {
       "id": "PR_kwDOTzbhR88AAAABRAUtHw",
@@ -161,59 +256,15 @@
       "review_note": "已完成的常规功能、缺陷修复、测试、文档或维护变更；保留在完整活动档案，不占主页精选位。"
     },
     {
-      "id": "PR_kwDOTzbhR88AAAABOYMymg",
-      "date": "2026-11-11",
+      "id": "PR_kwDOTzbhR88AAAABQ2u9uQ",
+      "date": "2026-11-21",
       "type": "pull_request",
       "repository": "zshebjtzs/tree-grow-game",
-      "title": "feat: add Windows offline desktop release",
-      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/4",
-      "description": "## Summary\n- Add a portable native Windows desktop host using Win32 and WebView2.\n- Preserve the existing Vite frontend, Canvas rendering, and module AI Web Worker.\n- Add per-monitor DPI awareness and package the application as a portable ZIP.\n- Add CI compilation, packaging, and WebView2/AI Worker smoke tests.\n- Update the Windows offline distribution section in README with both browser and desktop download/startup methods.\n\n## Validation\n- Windows Desktop Build has already passed on the featur",
-      "review_status": "featured",
-      "review_note": "Windows 离线桌面发行，体现桌面封装、构建与分发工程。"
-    },
-    {
-      "id": "PR_kwDOTzbhR88AAAABNo0Uyw",
-      "date": "2026-11-08",
-      "type": "pull_request",
-      "repository": "zshebjtzs/tree-grow-game",
-      "title": "fix: bundle AI worker for GitHub Pages",
-      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/3",
-      "description": "## Summary\n- Fix the AI Worker entry path so Vite bundles the Worker and its module dependencies for GitHub Pages.\n- Rewrite `README.md` in Simplified Chinese, covering the game's concept, core gameplay, implementation architecture, technology stack, development, deployment, and project structure.\n- Add `GAME-RULES.md` at the repository root with the complete setup, turn, growth, combat, fortress, branch destruction, freeze, AI, save/load, and victory rules.\n- Link the detailed rules document fr",
+      "title": "修复回放切换步骤时节点与连线残留",
+      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/26",
+      "description": "## 问题\n引入 F5「地图底图只绘制一次、播放时仅更新节点图层」优化后，地图与动态节点仍绘制在同一张 Canvas 上。`renderNodes()` 没有清除上一帧，导致已摧毁节点及其连线在回放切换步骤时残留。\n\n## 修复\n- `CanvasDrawer` 使用独立离屏 Canvas 缓存静态地图。\n- `renderMap()` 在离屏 Canvas 绘制地图，并合成到可见 Canvas。\n- `renderNodes()` 每帧清空可见 Canvas、恢复地图缓存，再绘制当前节点与连线。\n- 正式对局、教程和回放统一使用相同的绘制生命周期。\n\n## 测试\n- 增加 CanvasDrawer 回归测试，验证每帧先清除旧像素、恢复底图，再绘制当前节点；空节点帧也不会保留上一帧节点。\n- 等待 GitHub Actions 执行完整测试与构建。",
       "review_status": "archived",
       "review_note": "已完成的常规功能、缺陷修复、测试、文档或维护变更；保留在完整活动档案，不占主页精选位。"
-    },
-    {
-      "id": "PR_kwDOTzbhR88AAAABNoqlNQ",
-      "date": "2026-11-08",
-      "type": "pull_request",
-      "repository": "zshebjtzs/tree-grow-game",
-      "title": "feat: complete Tree Grow Game v1.0",
-      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/1",
-      "description": "## Summary\n- Complete the core Tree Grow Game gameplay, topology, combat, save/load, rendering, and AI implementation.\n- Add regression tests and GitHub Actions CI.\n- Add GitHub Pages deployment and Windows offline release workflows.\n- Preserve match mode and AI difficulty in save files.\n\n## Validation\n- GitHub Actions CI passed on the latest head commit.\n- Local gameplay verification completed by the maintainer.\n- Windows offline launch and Pages deployment remain post-merge release checks.",
-      "review_status": "featured",
-      "review_note": "TreeGrow v1.0 核心版本交付，代表独立项目从开发到可运行产品的完整落地。"
-    },
-    {
-      "id": "PR_kwDOTzbhR88AAAABNotOMQ",
-      "date": "2026-11-08",
-      "type": "pull_request",
-      "repository": "zshebjtzs/tree-grow-game",
-      "title": "fix: enable GitHub Pages during deployment",
-      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/2",
-      "description": "## Summary\n- Enable GitHub Pages automatically from the Pages deployment workflow when the site has not yet been enabled.\n- Keep the existing build, test, artifact upload, and deployment sequence unchanged.\n\n## Validation\n- The failing run confirmed `npm install`, all 28 tests, and `npm run build` pass.\n- The failure was `actions/configure-pages@v5` returning `Not Found` because no Pages site was enabled/configured.\n- This change sets `enablement: true`; the workflow run after merge will verify ",
-      "review_status": "archived",
-      "review_note": "已完成的常规功能、缺陷修复、测试、文档或维护变更；保留在完整活动档案，不占主页精选位。"
-    },
-    {
-      "id": "PR_kwDOTzbhR88AAAABP1ECWA",
-      "date": "2026-11-17",
-      "type": "pull_request",
-      "repository": "zshebjtzs/tree-grow-game",
-      "title": "R0–R4：完成独立对局回放系统",
-      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/22",
-      "description": "## 本次范围：R0–R4\n\n完成独立对局回放系统的架构、存档校验、工作区、控制系统与自动化验收。\n\n### R0：回放基础架构\n- `ReplaySession`：第 0 步为历史起点，第 N 步为第 N 个行动后的快照；快照深拷贝，回放状态独立。\n- `ReplayController`：任意跳转、首末步、前后步、播放/暂停、0.5×/1×/2×/4×；手动跳转会中断自动播放。\n- `AppState` 增加独立 `replay` screen。\n\n### R1：存档与棋谱校验\n- 新增 `ReplaySaveValidator`：重建独立地图，验证地图种子、基地、节点坐标/区域、快照结构、行动数据、行动前后链路和棋谱末端与存档当前状态的一致性。\n- 增加行动方与行动前回合一致性、行动后回合切换、新节点编号、根节点路径端点及地图连通路径校验。\n- 对旧存档缺失棋谱的情况，只生成“保存时局面”这一帧并明确标记历史不完整，不伪造此前行动。\n- 校验失败时不替换现有回放会话。\n\n### R2：独立只读回放工作区\n- 主菜单新增独立“对局回放”入口，与新游戏、读取存档分开。\n- 支持导入 ",
-      "review_status": "featured",
-      "review_note": "独立对局回放系统，属于重要的系统架构与功能交付。"
     },
     {
       "id": "PR_kwDOTzbhR88AAAABQp_76Q",
@@ -227,15 +278,15 @@
       "review_note": "大型存档与长棋谱性能优化，体现性能分析和工程优化。"
     },
     {
-      "id": "PR_kwDOTzbhR88AAAABPSEUzg",
-      "date": "2026-11-15",
+      "id": "PR_kwDOTzbhR88AAAABP1ECWA",
+      "date": "2026-11-17",
       "type": "pull_request",
       "repository": "zshebjtzs/tree-grow-game",
-      "title": "chore(release): prepare v1.2.0",
-      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/20",
-      "description": "## Release preparation for v1.2.0\n\n- Synchronize `package.json` version to `1.2.0`.\n- Add the Chinese release notes at `.github/releases/v1.2.0.md`.\n- Update the tag-triggered offline release workflow to publish those notes automatically.\n\n## Validation\n\n- CI and Windows Desktop Build must pass on the latest PR head before merge.\n- The `v1.2.0` tag will be created only after this PR is merged and final release assets are verified.",
-      "review_status": "archived",
-      "review_note": "已完成的常规功能、缺陷修复、测试、文档或维护变更；保留在完整活动档案，不占主页精选位。"
+      "title": "R0–R4：完成独立对局回放系统",
+      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/22",
+      "description": "## 本次范围：R0–R4\n\n完成独立对局回放系统的架构、存档校验、工作区、控制系统与自动化验收。\n\n### R0：回放基础架构\n- `ReplaySession`：第 0 步为历史起点，第 N 步为第 N 个行动后的快照；快照深拷贝，回放状态独立。\n- `ReplayController`：任意跳转、首末步、前后步、播放/暂停、0.5×/1×/2×/4×；手动跳转会中断自动播放。\n- `AppState` 增加独立 `replay` screen。\n\n### R1：存档与棋谱校验\n- 新增 `ReplaySaveValidator`：重建独立地图，验证地图种子、基地、节点坐标/区域、快照结构、行动数据、行动前后链路和棋谱末端与存档当前状态的一致性。\n- 增加行动方与行动前回合一致性、行动后回合切换、新节点编号、根节点路径端点及地图连通路径校验。\n- 对旧存档缺失棋谱的情况，只生成“保存时局面”这一帧并明确标记历史不完整，不伪造此前行动。\n- 校验失败时不替换现有回放会话。\n\n### R2：独立只读回放工作区\n- 主菜单新增独立“对局回放”入口，与新游戏、读取存档分开。\n- 支持导入 ",
+      "review_status": "featured",
+      "review_note": "独立对局回放系统，属于重要的系统架构与功能交付。"
     },
     {
       "id": "PR_kwDOTzbhR88AAAABPz2YXA",
@@ -245,6 +296,17 @@
       "title": "人机对战：基地选址与玩家先后手选择",
       "url": "https://github.com/zshebjtzs/tree-grow-game/pull/21",
       "description": "## 本次修改\n\n### 1. 双方基地均由玩家选择\n- 人机与双人模式统一采用固定顺序：先选择红方基地，再选择蓝方基地。\n- 移除 AI 自动随机选择蓝方基地及距离筛选逻辑。\n- 蓝方基地选择阶段支持自动保存与恢复。\n\n### 2. 人机对战增加玩家先后手选择\n- 主菜单对局配置增加“玩家先后手”选项。\n- 玩家可选择红方先手或蓝方后手。\n- 阵营配置贯穿 AI 初始化、Worker 请求、回合调度、行动验证、UI 提示、结算展示、存档和再来一局。\n- 双人模式保持原有红方先手行为。\n\n### 3. 测试\n- 扩展 AppState 与 RematchConfig 对蓝方玩家配置的验证。\n- 新增 AI 阵营映射单元测试。\n\n请重点验收红方玩家（AI 蓝方）和蓝方玩家（AI 红方）两种开局及后续回合切换。",
+      "review_status": "archived",
+      "review_note": "已完成的常规功能、缺陷修复、测试、文档或维护变更；保留在完整活动档案，不占主页精选位。"
+    },
+    {
+      "id": "PR_kwDOTzbhR88AAAABPSEUzg",
+      "date": "2026-11-15",
+      "type": "pull_request",
+      "repository": "zshebjtzs/tree-grow-game",
+      "title": "chore(release): prepare v1.2.0",
+      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/20",
+      "description": "## Release preparation for v1.2.0\n\n- Synchronize `package.json` version to `1.2.0`.\n- Add the Chinese release notes at `.github/releases/v1.2.0.md`.\n- Update the tag-triggered offline release workflow to publish those notes automatically.\n\n## Validation\n\n- CI and Windows Desktop Build must pass on the latest PR head before merge.\n- The `v1.2.0` tag will be created only after this PR is merged and final release assets are verified.",
       "review_status": "archived",
       "review_note": "已完成的常规功能、缺陷修复、测试、文档或维护变更；保留在完整活动档案，不占主页精选位。"
     },
@@ -293,17 +355,6 @@
       "review_note": "已完成的常规功能、缺陷修复、测试、文档或维护变更；保留在完整活动档案，不占主页精选位。"
     },
     {
-      "id": "PR_kwDOTzbhR88AAAABPJvbQg",
-      "date": "2026-11-14",
-      "type": "pull_request",
-      "repository": "zshebjtzs/tree-grow-game",
-      "title": "feat(ai): implement F0-F3 AI architecture and search upgrades",
-      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/14",
-      "description": "## Summary\n\nCompletes Stage F0 baseline, F1 tactical evaluation, F2 fixed difficulty profiles, and the first F3 search-engine increment.\n\n## F0 — Architecture and performance baseline\n- Document the AI decision pipeline, implementation boundaries, performance hotspots, and target architecture.\n- Add `npm run benchmark:ai` with repeatable p50/p95/mean/max measurements.\n- Run the benchmark in CI as an observational baseline.\n- Remove the artificial 300ms Worker response delay.\n\n## F1 — Tactical an",
-      "review_status": "archived",
-      "review_note": "已完成的常规功能、缺陷修复、测试、文档或维护变更；保留在完整活动档案，不占主页精选位。"
-    },
-    {
       "id": "PR_kwDOTzbhR88AAAABPQI3dw",
       "date": "2026-11-15",
       "type": "pull_request",
@@ -313,6 +364,17 @@
       "description": "## Summary\n\n- Add an isolated tutorial runtime built on deterministic, validated scenarios.\n- Route player, AI, and tutorial growth through the shared authoritative growth action service.\n- Add a dedicated interactive tutorial entry and responsive learning workspace, separate from normal match UI and persistence.\n- Teach board topology, node selection, legal growth, turn order, root first-growth rules, ordinary combat and freeze resolution, enemy-base invasion, branching, fortresses, and a final",
       "review_status": "featured",
       "review_note": "完整交互式新手教程，体现教学流程与游戏规则系统的整合。"
+    },
+    {
+      "id": "PR_kwDOTzbhR88AAAABPJvbQg",
+      "date": "2026-11-14",
+      "type": "pull_request",
+      "repository": "zshebjtzs/tree-grow-game",
+      "title": "feat(ai): implement F0-F3 AI architecture and search upgrades",
+      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/14",
+      "description": "## Summary\n\nCompletes Stage F0 baseline, F1 tactical evaluation, F2 fixed difficulty profiles, and the first F3 search-engine increment.\n\n## F0 — Architecture and performance baseline\n- Document the AI decision pipeline, implementation boundaries, performance hotspots, and target architecture.\n- Add `npm run benchmark:ai` with repeatable p50/p95/mean/max measurements.\n- Run the benchmark in CI as an observational baseline.\n- Remove the artificial 300ms Worker response delay.\n\n## F1 — Tactical an",
+      "review_status": "archived",
+      "review_note": "已完成的常规功能、缺陷修复、测试、文档或维护变更；保留在完整活动档案，不占主页精选位。"
     },
     {
       "id": "PR_kwDOTzbhR88AAAABPHUpLA",
@@ -414,13 +476,46 @@
       "review_note": "已完成的常规功能、缺陷修复、测试、文档或维护变更；保留在完整活动档案，不占主页精选位。"
     },
     {
-      "id": "PR_kwDOTzbhR88AAAABQ2u9uQ",
-      "date": "2026-11-21",
+      "id": "PR_kwDOTzbhR88AAAABOYMymg",
+      "date": "2026-11-11",
       "type": "pull_request",
       "repository": "zshebjtzs/tree-grow-game",
-      "title": "修复回放切换步骤时节点与连线残留",
-      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/26",
-      "description": "## 问题\n引入 F5「地图底图只绘制一次、播放时仅更新节点图层」优化后，地图与动态节点仍绘制在同一张 Canvas 上。`renderNodes()` 没有清除上一帧，导致已摧毁节点及其连线在回放切换步骤时残留。\n\n## 修复\n- `CanvasDrawer` 使用独立离屏 Canvas 缓存静态地图。\n- `renderMap()` 在离屏 Canvas 绘制地图，并合成到可见 Canvas。\n- `renderNodes()` 每帧清空可见 Canvas、恢复地图缓存，再绘制当前节点与连线。\n- 正式对局、教程和回放统一使用相同的绘制生命周期。\n\n## 测试\n- 增加 CanvasDrawer 回归测试，验证每帧先清除旧像素、恢复底图，再绘制当前节点；空节点帧也不会保留上一帧节点。\n- 等待 GitHub Actions 执行完整测试与构建。",
+      "title": "feat: add Windows offline desktop release",
+      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/4",
+      "description": "## Summary\n- Add a portable native Windows desktop host using Win32 and WebView2.\n- Preserve the existing Vite frontend, Canvas rendering, and module AI Web Worker.\n- Add per-monitor DPI awareness and package the application as a portable ZIP.\n- Add CI compilation, packaging, and WebView2/AI Worker smoke tests.\n- Update the Windows offline distribution section in README with both browser and desktop download/startup methods.\n\n## Validation\n- Windows Desktop Build has already passed on the featur",
+      "review_status": "featured",
+      "review_note": "Windows 离线桌面发行，体现桌面封装、构建与分发工程。"
+    },
+    {
+      "id": "PR_kwDOTzbhR88AAAABNo0Uyw",
+      "date": "2026-11-08",
+      "type": "pull_request",
+      "repository": "zshebjtzs/tree-grow-game",
+      "title": "fix: bundle AI worker for GitHub Pages",
+      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/3",
+      "description": "## Summary\n- Fix the AI Worker entry path so Vite bundles the Worker and its module dependencies for GitHub Pages.\n- Rewrite `README.md` in Simplified Chinese, covering the game's concept, core gameplay, implementation architecture, technology stack, development, deployment, and project structure.\n- Add `GAME-RULES.md` at the repository root with the complete setup, turn, growth, combat, fortress, branch destruction, freeze, AI, save/load, and victory rules.\n- Link the detailed rules document fr",
+      "review_status": "archived",
+      "review_note": "已完成的常规功能、缺陷修复、测试、文档或维护变更；保留在完整活动档案，不占主页精选位。"
+    },
+    {
+      "id": "PR_kwDOTzbhR88AAAABNoqlNQ",
+      "date": "2026-11-08",
+      "type": "pull_request",
+      "repository": "zshebjtzs/tree-grow-game",
+      "title": "feat: complete Tree Grow Game v1.0",
+      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/1",
+      "description": "## Summary\n- Complete the core Tree Grow Game gameplay, topology, combat, save/load, rendering, and AI implementation.\n- Add regression tests and GitHub Actions CI.\n- Add GitHub Pages deployment and Windows offline release workflows.\n- Preserve match mode and AI difficulty in save files.\n\n## Validation\n- GitHub Actions CI passed on the latest head commit.\n- Local gameplay verification completed by the maintainer.\n- Windows offline launch and Pages deployment remain post-merge release checks.",
+      "review_status": "featured",
+      "review_note": "TreeGrow v1.0 核心版本交付，代表独立项目从开发到可运行产品的完整落地。"
+    },
+    {
+      "id": "PR_kwDOTzbhR88AAAABNotOMQ",
+      "date": "2026-11-08",
+      "type": "pull_request",
+      "repository": "zshebjtzs/tree-grow-game",
+      "title": "fix: enable GitHub Pages during deployment",
+      "url": "https://github.com/zshebjtzs/tree-grow-game/pull/2",
+      "description": "## Summary\n- Enable GitHub Pages automatically from the Pages deployment workflow when the site has not yet been enabled.\n- Keep the existing build, test, artifact upload, and deployment sequence unchanged.\n\n## Validation\n- The failing run confirmed `npm install`, all 28 tests, and `npm run build` pass.\n- The failure was `actions/configure-pages@v5` returning `Not Found` because no Pages site was enabled/configured.\n- This change sets `enablement: true`; the workflow run after merge will verify ",
       "review_status": "archived",
       "review_note": "已完成的常规功能、缺陷修复、测试、文档或维护变更；保留在完整活动档案，不占主页精选位。"
     },
@@ -500,17 +595,6 @@
       "description": "## Summary\n- Add `github/spec-kit` under `community/spec-kit` as a Git submodule.\n- Pin the submodule to upstream commit `7370e592f3cd9c06e5b698983957e227c75b30e2`.\n- Add `.gitmodules` with the upstream repository URL.\n\n## Usage\nClone with `git clone --recurse-submodules https://github.com/zshebjtzs/my-agent-skills.git` to fetch the submodule contents. For an existing clone, run `git submodule update --init --recursive`.\n\nTo update the pinned upstream revision later, run `git submodule update --",
       "review_status": "archived",
       "review_note": "已完成的常规功能、缺陷修复、测试、文档或维护变更；保留在完整活动档案，不占主页精选位。"
-    },
-    {
-      "id": "external-issue:tangyixiao/CSP-2026#71",
-      "date": "2026-11-23",
-      "type": "issue",
-      "repository": "tangyixiao/CSP-2026",
-      "title": "建议：扩展为统一的 CCF 信息学竞赛资料归档平台",
-      "url": "https://github.com/tangyixiao/CSP-2026/issues/71",
-      "description": "提出将单一赛事资料归档项目抽象为统一 CCF 信息学竞赛资料归档平台的架构建议，涵盖通用平台核心、赛事独立数据模块与跨赛事索引。",
-      "review_status": "archived",
-      "review_note": "外部仓库的架构设计提案，具有技术讨论价值；Issue 仍开放，作为外部贡献归档，不列为已完成成果。"
     }
   ]
 }
