@@ -2,6 +2,54 @@
 
 仅收录已审核记录。
 
+## 2026-12-13 — [【M3.19】考点承办历史与执行准备快照](https://github.com/zshebjtzs/OI-association-simulator/pull/94)
+
+**仓库：** zshebjtzs/OI-association-simulator
+
+为赛事报告冻结逐考点执行准备快照，记录身份、运营、可靠性、人员、设备与场地保障事实；新增考点承办历史查询，区分 completed、degraded、not-held，并在区域考点档案中展示承办统计、最近报告及保障明细。SaveFile v32→v33 迁移只为旧报告补空快照，不反推历史事实；后续档案变化也不会回写历史报告。PR 已合并至 main。
+
+> 普通归档：是区域考点系统的重要纵向完善，但属于既有经营系统的专项能力扩展，暂不占主页精选位。
+
+## 2026-12-13 — [feat: add configurable chess clock](https://github.com/zshebjtzs/tree-grow-game/pull/99)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+为对局加入可配置棋钟，整合计时模式、持久化时钟状态以及存档/回放校验，并修复运行时小数毫秒余额在持久化边界上的序列化问题。npm test、构建、Pages 构建验证、回放存档性能基线、AI 决策耗时基线和浏览器手动验收均通过。PR 合并至 develop-2.0，尚未合并至 main。
+
+> 普通归档：对局体验与持久化链路的完整功能增量，具备自动化及手动验收证据；目前位于 develop-2.0。
+
+## 2026-12-13 — [feat: reorganize match and replay workspace layout](https://github.com/zshebjtzs/tree-grow-game/pull/101)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+重构实时对局与回放工作区：采用以地图为中心的三栏布局，加入可折叠/拖动调整的侧栏、持久化布局偏好、上下文 HUD、回放缩放控制和自适应紧凑布局；同时支持键盘/指针调整及触屏平移、双指缩放。CI 与 Windows Smoke Test 均通过。PR 合并至 develop-2.0，尚未合并至 main；未修改游戏规则或 AI 行为。
+
+> 普通归档：较大规模的 UI/交互工程改造，有 CI 与 Windows 冒烟测试证据；作为 develop-2.0 阶段性成果保留，不提前表述为主分支发行。
+
+## 2026-12-12 — [M3.15: 建立国家队培养与 IOI 派队闭环](https://github.com/zshebjtzs/OI-association-simulator/pull/89)
+
+**仓库：** zshebjtzs/OI-association-simulator
+
+新增版本化国家队培养周期，绑定上一赛季已完成的 NOI 正式赛与赛后报告；将国家集训队组建、冬季集训营出席、后续训练完成、国家队选拔与 IOI 派队串成有约束的流程。资格仅接受正式 NOI 报名且有参赛结果的高中选手，夏令营体验路线明确排除；各阶段通过状态校验、跨记录引用校验和 SaveFile v29 迁移保证一致性。系统不引入自动排名、分数线、未经确认的名额限制或 IOI 表现预测。PR 已合并至 main。
+
+> 权重评估后精选：工程交付、领域建模与跨阶段约束均有明确成果；将国家队培养和 IOI 派队从概念推进为可追溯的持久化业务闭环。主分支已合并，桌面端专项验收仍未完成。
+
+## 2026-12-12 — [[AI 2.0] Assemble immutable save-history batches into cumulative datasets](https://github.com/zshebjtzs/tree-grow-game/pull/97)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+新增不可变历史存档批次的确定性整合流程，将多个批次组装为可供现有质量分析、数据切分和审计工具直接使用的 Schema v1 数据集。整合前校验批次清单、文件哈希、样本有效性与身份；一致的重复样本可去重，内容冲突则硬性拒绝，并保留来源批次与数据溯源。该 PR 合并至长期开发分支 feature/neural-ai，不代表模型已经训练或接入正式运行时。
+
+> 普通归档：神经网络 AI 数据管线的实质性进展，但合并目标是 feature/neural-ai，且尚未进入模型训练与运行时接入阶段。
+
+## 2026-12-12 — [feat: add global settings](https://github.com/zshebjtzs/tree-grow-game/pull/98)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+为开始界面、对局和回放加入统一的全局设置入口；通过版本化 SettingsManager 在 localStorage 中持久化主题、动画、音效和音量设置，并支持旧主题偏好迁移、JSON 导入/导出及恢复默认值。设置变化可同步应用于对局与回放。单元测试、构建和 Pages 构建验证通过；PR 合并至 develop-2.0，尚未合并至 main，且未进行浏览器手动回归。
+
+> 普通归档：完成度较高的通用设置系统，验证覆盖自动化测试与构建；仍处于 develop-2.0 集成分支。
+
 ## 2026-12-08 — [【Vertical Slice】接通协会经营主界面与首场 NOIP 可玩流程](https://github.com/zshebjtzs/OI-association-simulator/pull/64)
 
 **仓库：** zshebjtzs/OI-association-simulator

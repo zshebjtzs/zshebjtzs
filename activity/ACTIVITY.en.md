@@ -2,6 +2,54 @@
 
 Only reviewed records are included.
 
+## 2026-12-13 — [【M3.19】考点承办历史与执行准备快照](https://github.com/zshebjtzs/OI-association-simulator/pull/94)
+
+**Repository:** zshebjtzs/OI-association-simulator
+
+Freezes a per-site execution-readiness snapshot in each event report, covering identity, operations, reliability, staffing, equipment, and venue support. Adds historical site lookup that distinguishes completed, degraded, and not-held events, links past site records to reports, and displays hosting history in regional site profiles. The SaveFile v32→v33 migration adds empty snapshots to old reports only; it does not reconstruct historical facts, and later profile changes do not rewrite past reports. Merged into main.
+
+> Archived: a meaningful extension of the regional site-management system, but a focused capability increment rather than a top-level profile highlight.
+
+## 2026-12-13 — [feat: add configurable chess clock](https://github.com/zshebjtzs/tree-grow-game/pull/99)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Adds configurable chess clocks to matches, integrating clock modes, persisted timer state, and save/replay validation. It also fixes serialization of fractional runtime milliseconds at the persistence boundary. npm test, build, Pages verification, replay-save performance baseline, AI decision-time baseline, and manual browser acceptance all passed. Merged into develop-2.0, not main.
+
+> Archived: a complete gameplay and persistence feature with automated and manual acceptance evidence; currently in develop-2.0.
+
+## 2026-12-13 — [feat: reorganize match and replay workspace layout](https://github.com/zshebjtzs/tree-grow-game/pull/101)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Reworks the live-match and replay screens into a map-centered workspace with collapsible, resizable sidebars, persistent layout preferences, a contextual HUD, replay zoom controls, and adaptive compact layouts. Adds pointer/keyboard resizing and touch pan/pinch gestures while preserving single-finger game interaction. CI and the Windows smoke test passed. Merged into develop-2.0, not main; game rules and AI behavior were unchanged.
+
+> Archived: a substantial UI and interaction refactor with CI and Windows smoke-test evidence. Preserved as a develop-2.0 milestone without implying a main-branch release.
+
+## 2026-12-12 — [M3.15: 建立国家队培养与 IOI 派队闭环](https://github.com/zshebjtzs/OI-association-simulator/pull/89)
+
+**Repository:** zshebjtzs/OI-association-simulator
+
+Adds a versioned national-team development cycle bound to the completed formal NOI instance and postmortem report from the preceding season. It connects explicit training-team formation, January winter-camp attendance, subsequent training completion, final national-team selection, and IOI delegation with cross-stage validation. Eligibility is restricted to senior-high participants with formal NOI registration and recorded participation; the summer-camp experience route is excluded. SaveFile v29 migration adds an empty cycle list without inferring historical outcomes. The workflow deliberately avoids unverified quotas, ranking, score thresholds, and performance prediction. Merged into main.
+
+> Featured after weighted review: a substantial domain-modeling and delivery milestone that turns national-team development and IOI delegation into a persistent, auditable workflow with explicit eligibility and cross-stage constraints. Merged into the default branch; dedicated desktop acceptance remains outstanding.
+
+## 2026-12-12 — [[AI 2.0] Assemble immutable save-history batches into cumulative datasets](https://github.com/zshebjtzs/tree-grow-game/pull/97)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Adds deterministic assembly of immutable save-history batches into a cumulative Schema v1 dataset for the existing quality analyzer, split exporter, and split auditor. It verifies batch manifests, file hashes, sample validity and identity; consistent duplicate sample IDs can be deduplicated, while conflicting content is rejected. Provenance is preserved for every source batch. Merged into the long-lived feature/neural-ai branch; this is a dataset-pipeline milestone, not evidence of model training or runtime integration.
+
+> Archived: a substantive neural-AI data-pipeline increment, merged into feature/neural-ai. Model training and runtime integration have not yet begun.
+
+## 2026-12-12 — [feat: add global settings](https://github.com/zshebjtzs/tree-grow-game/pull/98)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Adds a shared global settings dialog across the start, match, and replay screens. A versioned SettingsManager persists theme, animation, sound, and volume preferences in localStorage, migrates the legacy theme value, and supports validated JSON import/export and reset. Settings are applied consistently to live matches and replay. Unit tests, build, and Pages verification passed. Merged into develop-2.0, not main; manual browser regression was not performed.
+
+> Archived: a well-scoped global settings system with automated test and build evidence; currently integrated into develop-2.0 rather than main.
+
 ## 2026-12-08 — [【Vertical Slice】接通协会经营主界面与首场 NOIP 可玩流程](https://github.com/zshebjtzs/OI-association-simulator/pull/64)
 
 **Repository:** zshebjtzs/OI-association-simulator
