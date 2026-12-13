@@ -2,6 +2,14 @@
 
 仅收录已审核记录。
 
+## 2026-12-08 — [【Vertical Slice】接通协会经营主界面与首场 NOIP 可玩流程](https://github.com/zshebjtzs/OI-association-simulator/pull/64)
+
+**仓库：** zshebjtzs/OI-association-simulator
+
+完成 OI Association Simulator 首条可操作 Vertical Slice：从新建协会、人员与资源初始化、命题筹备、NOIP 赛事执行，到赛后报告、财务结算与历史经营反馈，形成端到端 Web 游戏流程。Vue 经营工作台通过既有 Application Commands 操作领域状态；浏览器 LocalStorage 存档复用 SaveFile v20 的校验、序列化与迁移逻辑，核心领域不依赖浏览器或 UI 框架。TypeScript、ESLint、21 个测试文件共 137 项测试及 Pages Build 全部通过。Windows/Tauri 桌面构建与本机启动验收仍待手动验证，因此仅将 Web Vertical Slice 标记为已交付，不宣称桌面端已完成。
+
+> Balanced 策略下精选：这是从领域系统到可操作产品的关键工程里程碑，形成端到端可玩闭环并有明确 CI 证据。描述限定为已验证的 Web 流程；Windows/Tauri 桌面验收尚未完成。
+
 ## 2026-11-29 — [Tree Grow Game v1.6.0](https://github.com/zshebjtzs/tree-grow-game/releases/tag/v1.6.0)
 
 **仓库：** zshebjtzs/tree-grow-game
