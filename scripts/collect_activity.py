@@ -50,6 +50,8 @@ def search_items(query, kind):
     for page in range(1, MAX_SEARCH_PAGES + 1):
         url = f"{API}/search/issues?q={encoded}&sort=updated&order=desc&per_page=100&page={page}"
         data = get_json(url)
+        if data.get("incomplete_results"):
+            raise RuntimeError(f"GitHub Search API marked {kind} results incomplete.")
         total_count = int(data.get("total_count", 0))
         items.extend(data.get("items", []))
         if len(items) >= total_count or len(data.get("items", [])) < 100:
@@ -83,6 +85,12 @@ def search_commits(query):
 
 def normalize_search_item(item, kind):
     repo = item.get("repository") or {}
+    repository_name = repo.get("full_name")
+    if not repository_name:
+        repository_url = item.get("repository_url") or ""
+        marker = "/repos/"
+        if marker in repository_url:
+            repository_name = repository_url.split(marker, 1)[1].strip("/")
     number = item.get("number")
     actual_kind = "pull_request" if item.get("pull_request") else "issue"
     merged = bool(item.get("pull_request", {}).get("merged_at"))
@@ -90,7 +98,7 @@ def normalize_search_item(item, kind):
     return {
         "id": item.get("node_id") or item.get("html_url"),
         "source": "github",
-        "repository": repo.get("full_name"),
+        "repository": repository_name,
         "url": item.get("html_url"),
         "type": actual_kind,
         "title": item.get("title") or f"{kind} #{number}",
