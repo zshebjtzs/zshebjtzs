@@ -9,6 +9,7 @@ on:
       - "scripts/**"
       - "requirements.txt"
       - ".github/workflows/validate-profile.yml"
+      - ".github/workflows/collect-activity.yml"
 
 permissions:
   contents: read

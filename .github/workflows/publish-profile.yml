@@ -11,6 +11,7 @@ on:
       - "requirements.txt"
       - ".github/workflows/publish-profile.yml"
       - ".github/workflows/validate-profile.yml"
+      - ".github/workflows/collect-activity.yml"
   push:
     branches: [main]
     paths:
