@@ -71,6 +71,8 @@ def search_commits(query):
     for page in range(1, MAX_SEARCH_PAGES + 1):
         url = f"{API}/search/commits?q={encoded}&sort=committer-date&order=desc&per_page=100&page={page}"
         data = get_json(url)
+        if data.get("incomplete_results"):
+            raise RuntimeError("GitHub Commit Search marked results incomplete.")
         total_count = int(data.get("total_count", 0))
         items.extend(data.get("items", []))
         if len(items) >= total_count or len(data.get("items", [])) < 100:
