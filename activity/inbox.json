@@ -13,7 +13,9 @@
     "author": "zshebjtzs",
     "number": 64,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "featured",
+    "featured": true,
+    "review_note": "Balanced 策略下精选：这是从领域系统到可操作产品的关键工程里程碑，形成端到端可玩闭环并有明确 CI 证据。描述限定为已验证的 Web 流程；Windows/Tauri 桌面验收尚未完成。"
   },
   {
     "id": "PR_kwDOWHsYes8AAAABUu-_XA",
