@@ -26,6 +26,13 @@ jobs:
           cache: pip
       - name: Install dependencies
         run: pip install -r requirements.txt
+      - name: Restore activity sync checkpoint
+        uses: actions/cache/restore@v4
+        with:
+          path: data/sync-state.json
+          key: activity-sync-${{ github.run_id }}
+          restore-keys: |
+            activity-sync-
       - name: Collect public GitHub activity
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -34,6 +41,11 @@ jobs:
           python -m py_compile scripts/*.py
           python scripts/collect_activity.py
           python scripts/normalize_activity.py
+      - name: Save successful activity sync checkpoint
+        uses: actions/cache/save@v4
+        with:
+          path: data/sync-state.json
+          key: activity-sync-${{ github.run_id }}
       - name: Open or update review pull request
         uses: peter-evans/create-pull-request@v6
         with:
@@ -54,4 +66,3 @@ jobs:
           add-paths: |
             data/collected-activity.json
             activity/inbox.json
-            data/sync-state.json
