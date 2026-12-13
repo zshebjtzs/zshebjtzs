@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Collect public GitHub profile metrics into a cacheable, reproducible JSON snapshot."""
+"""Collect public GitHub profile metrics; never mark stale fallback data as fresh."""
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -7,7 +7,6 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 import json
 import os
-import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 USERNAME = os.getenv("GITHUB_USERNAME", "zshebjtzs")
@@ -27,7 +26,7 @@ def request_json(url, method="GET", payload=None):
     if data is not None:
         headers["Content-Type"] = "application/json"
     req = Request(url, data=data, headers=headers, method=method)
-    with urlopen(req, timeout=25) as response:
+    with urlopen(req, timeout=30) as response:
         return json.loads(response.read().decode("utf-8"))
 
 
@@ -44,7 +43,7 @@ def issue_count(query):
 def collect_repositories():
     repos, page = [], 1
     while True:
-        url = f"https://api.github.com/users/{USERNAME}/repos?" + urlencode({
+        url = "https://api.github.com/users/" + USERNAME + "/repos?" + urlencode({
             "type": "owner", "per_page": 100, "page": page, "sort": "updated"
         })
         batch = request_json(url)
@@ -56,7 +55,6 @@ def collect_repositories():
 
 
 def collect_contributions(now):
-    """Fetch the last 365 days of public contribution-calendar data."""
     start = now - timedelta(days=364)
     query = """
     query($login: String!, $from: DateTime!, $to: DateTime!) {
@@ -64,9 +62,7 @@ def collect_contributions(now):
         contributionsCollection(from: $from, to: $to) {
           contributionCalendar {
             totalContributions
-            weeks {
-              contributionDays { date contributionCount }
-            }
+            weeks { contributionDays { date contributionCount } }
           }
         }
       }
@@ -82,77 +78,79 @@ def collect_contributions(now):
     }
     result = request_json("https://api.github.com/graphql", method="POST", payload=payload)
     if result.get("errors"):
-        raise RuntimeError("GitHub GraphQL returned errors")
+        raise RuntimeError("GitHub GraphQL returned errors: " + json.dumps(result["errors"]))
     user = (result.get("data") or {}).get("user") or {}
     calendar = user.get("contributionsCollection", {}).get("contributionCalendar")
     if not calendar:
         raise RuntimeError("Contribution calendar is unavailable")
-    days = []
-    for week in calendar.get("weeks", []):
-        days.extend(week.get("contributionDays", []))
+    days = [
+        {"date": d["date"], "count": int(d["contributionCount"])}
+        for week in calendar.get("weeks", [])
+        for d in week.get("contributionDays", [])
+        if d.get("date")
+    ]
     return {
         "total": int(calendar.get("totalContributions", 0)),
-        "days": [
-            {"date": d["date"], "count": int(d["contributionCount"])}
-            for d in days if d.get("date")
-        ],
+        "days": days,
+        "fetched_at": now.isoformat(),
     }
 
 
 def main():
     now = datetime.now(timezone.utc)
-    previous = {}
-    if OUTPUT.exists():
+    fetched_at = now.isoformat()
+
+    # Required sources are fail-fast. The previous snapshot remains untouched on error.
+    repos = collect_repositories()
+    metrics = {
+        "total_commits": search_count(f"author:{USERNAME}"),
+        "total_pull_requests": issue_count(f"author:{USERNAME} type:pr"),
+        "total_issues": issue_count(f"author:{USERNAME} type:issue"),
+        "followers": int(request_json(f"https://api.github.com/users/{USERNAME}").get("followers", 0)),
+    }
+    contributions = collect_contributions(now)
+
+    languages = {}
+    language_failures = []
+    for repo in repos:
         try:
-            previous = json.loads(OUTPUT.read_text(encoding="utf-8"))
-        except (ValueError, OSError):
-            previous = {}
+            values = request_json(repo["languages_url"])
+            for name, size in values.items():
+                languages[name] = languages.get(name, 0) + int(size)
+        except (HTTPError, URLError, TimeoutError, ValueError, KeyError) as exc:
+            language_failures.append({"repository": repo.get("full_name"), "error": str(exc)})
 
-    try:
-        repos = collect_repositories()
-        languages = {}
-        for repo in repos:
-            try:
-                values = request_json(repo["languages_url"])
-                for name, size in values.items():
-                    languages[name] = languages.get(name, 0) + int(size)
-            except (HTTPError, URLError, TimeoutError, ValueError):
-                continue
-
-        metrics = {
-            "total_commits": search_count(f"author:{USERNAME}"),
-            "total_pull_requests": issue_count(f"author:{USERNAME} type:pr"),
-            "total_issues": issue_count(f"author:{USERNAME} type:issue"),
-        }
-        try:
-            contributions = collect_contributions(now)
-        except (HTTPError, URLError, TimeoutError, ValueError, RuntimeError, KeyError):
-            contributions = previous.get("contributions", {"total": 0, "days": []})
-
-        data = {
-            "schema_version": 1,
-            "username": USERNAME,
-            "generated_at": now.isoformat(),
-            "source": "GitHub REST and GraphQL APIs; public data only",
-            "metrics": {
-                **metrics,
-                "public_repositories": len(repos),
-                "stars": sum(int(r.get("stargazers_count", 0)) for r in repos),
-                "forks": sum(int(r.get("forks_count", 0)) for r in repos),
-                "followers": int(request_json(f"https://api.github.com/users/{USERNAME}").get("followers", 0)),
-                "yearly_contributions": int(contributions.get("total", 0)),
+    data = {
+        "schema_version": 2,
+        "username": USERNAME,
+        "generated_at": fetched_at,
+        "source": "GitHub REST and GraphQL APIs; public data only",
+        "source_status": {
+            "repositories": {"status": "success", "fetched_at": fetched_at},
+            "metrics": {"status": "success", "fetched_at": fetched_at},
+            "contribution_calendar": {"status": "success", "fetched_at": contributions["fetched_at"]},
+            "languages": {
+                "status": "partial" if language_failures else "success",
+                "fetched_at": fetched_at,
+                "failed_repository_count": len(language_failures),
+                "failures": language_failures[:20],
             },
-            "languages": dict(sorted(languages.items(), key=lambda item: item[1], reverse=True)[:8]),
-            "contributions": contributions,
-        }
-        OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-        OUTPUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        print("Updated public GitHub profile statistics.")
-    except (HTTPError, URLError, TimeoutError, ValueError, KeyError) as exc:
-        if previous:
-            print(f"Collection failed; retaining previous stats snapshot: {exc}", file=sys.stderr)
-            return
-        raise
+        },
+        "metrics": {
+            **metrics,
+            "public_repositories": len(repos),
+            "stars": sum(int(r.get("stargazers_count", 0)) for r in repos),
+            "forks": sum(int(r.get("forks_count", 0)) for r in repos),
+            "yearly_contributions": contributions["total"],
+        },
+        "languages": dict(sorted(languages.items(), key=lambda item: item[1], reverse=True)[:8]),
+        "contributions": contributions,
+    }
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    OUTPUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print("Updated public GitHub profile statistics from successful API responses.")
+    if language_failures:
+        print(f"Warning: language data is partial; {len(language_failures)} repositories could not be queried.")
 
 
 if __name__ == "__main__":
