@@ -62,6 +62,25 @@ def search_items(query, kind):
     return [normalize_search_item(x, kind) for x in items]
 
 
+def search_commits(query):
+    encoded = urllib.parse.quote(query, safe=":><=-")
+    items = []
+    total_count = None
+    for page in range(1, MAX_SEARCH_PAGES + 1):
+        url = f"{API}/search/commits?q={encoded}&sort=committer-date&order=desc&per_page=100&page={page}"
+        data = get_json(url)
+        total_count = int(data.get("total_count", 0))
+        items.extend(data.get("items", []))
+        if len(items) >= total_count or len(data.get("items", [])) < 100:
+            break
+    if total_count is not None and len(items) < total_count:
+        raise RuntimeError(
+            f"GitHub Commit Search returned only {len(items)} of {total_count} results. "
+            "The 1,000-result search cap was reached; narrow the query before advancing the sync checkpoint."
+        )
+    return [normalize_commit(item) for item in items]
+
+
 def normalize_search_item(item, kind):
     repo = item.get("repository") or {}
     number = item.get("number")
@@ -168,10 +187,7 @@ def main():
         activities += search_items(f"author:{USERNAME} is:pr{date_filter}", "pull_request")
         activities += search_items(f"author:{USERNAME} is:issue{date_filter}", "issue")
         commit_filter = f" committer-date:>={since}" if since else ""
-        activities += [
-            normalize_commit(x)
-            for x in search_items(f"author:{USERNAME}{commit_filter}", "commit")
-        ]
+        activities += search_commits(f"author:{USERNAME}{commit_filter}")
         events = paginate(f"{API}/users/{USERNAME}/events/public", max_pages=3)
         for event in events:
             item = normalize_event(event)
