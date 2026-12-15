@@ -12,7 +12,9 @@
     "updated_at": "2026-12-13T21:56:41.000+08:00",
     "author": "zshebjtzs",
     "sha": "33b5ea936ee4b7d27a4d2d53c5dfb6919979e115",
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：主页仓库自身的原始 Commit 仅记录自动审核数据处理过程，不作为独立工程成果公开。"
   },
   {
     "id": "commit:33f647dc1dba828457d38fd90a802820070c00f6",
@@ -27,7 +29,9 @@
     "updated_at": "2026-12-13T21:54:07.000+08:00",
     "author": "zshebjtzs",
     "sha": "33f647dc1dba828457d38fd90a802820070c00f6",
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：主页仓库自身的原始 Commit 仅同步既有人工审核决定，不作为独立成果公开。"
   },
   {
     "id": "commit:cf232f91d3e31666eab7b28e8d54bc410c447657",
@@ -94,7 +98,10 @@
     "author": "zshebjtzs",
     "number": 103,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "进行中归档：这是表现层与规则事件解耦的架构切片，但 PR 尚未合并，CI 与浏览器验收仍在进行；仅记录为进行中，不表述为已交付。",
+    "review_note_en": "In progress: an architectural slice separating presentation from rule events. The PR is still open, CI is running, and browser acceptance is pending; this is not described as completed delivery."
   },
   {
     "id": "PR_kwDOTzbhR88AAAABStmB_g",
@@ -128,7 +135,10 @@
     "author": "zshebjtzs",
     "number": 102,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：跨存档、回放与撤销策略的架构边界重构，具备自动化和手动验收证据；明确标注目前仅合并至 develop-2.0。",
+    "review_note_en": "Archived: a substantial architecture refactor across saves, replay, and undo policies with automated and manual acceptance evidence. Explicitly recorded as merged into develop-2.0, not main."
   },
   {
     "id": "PR_kwDOV88D288AAAABWghbXg",
@@ -144,7 +154,9 @@
     "author": "zshebjtzs",
     "number": 20,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该 PR 仅批量整理原始活动噪声并保留数据，不属于需要在个人主页展示的独立产品或工程成果。"
   },
   {
     "id": "commit:1a11741892cd27dc4ede7ab5ba695598a073858d",
@@ -159,7 +171,9 @@
     "updated_at": "2026-12-13T13:54:25.000Z",
     "author": "zshebjtzs",
     "sha": "1a11741892cd27dc4ede7ab5ba695598a073858d",
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：主页仓库自动生成的统计与视觉资源刷新属于发布维护过程，不单独展示。"
   },
   {
     "id": "PR_kwDOV88D288AAAABWgfggA",
@@ -175,7 +189,9 @@
     "author": "zshebjtzs",
     "number": 19,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该 PR 仅同步已确认的编辑审核状态和英文标题，不构成独立工程成果。"
   },
   {
     "id": "commit:646e3db1e3b8fc4e8cc88ac9ba374ae477dfd3d2",
@@ -190,7 +206,9 @@
     "updated_at": "2026-12-13T13:51:36.000Z",
     "author": "zshebjtzs",
     "sha": "646e3db1e3b8fc4e8cc88ac9ba374ae477dfd3d2",
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：主页仓库自动生成的统计与视觉资源刷新属于发布维护过程，不单独展示。"
   },
   {
     "id": "commit:249345f1a2c7a8ef5c4133bbccbb94ff92766343",
@@ -240,7 +258,10 @@
     "author": "zshebjtzs",
     "number": 17,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：修复增量采集检查点的跨运行持久化问题，减少定时任务重复回填；属于重要自动化基础设施维护，不占主页精选位。",
+    "review_note_en": "Archived: fixes cross-run persistence of the incremental collection checkpoint and prevents repeated scheduled backfills. Important automation maintenance, but not a top-level profile highlight."
   },
   {
     "id": "commit:4085e6fdec98cf83a76b14f98e3a2750534ee549",
@@ -273,7 +294,10 @@
     "author": "zshebjtzs",
     "number": 16,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：主页维护系统的重要工程修复，改善增量采集完整性与失败恢复能力，但属于基础设施维护，不占主页精选位。",
+    "review_note_en": "Archived: an important engineering fix to the profile-maintenance pipeline, improving incremental collection completeness and failure recovery without warranting a top-level highlight."
   },
   {
     "id": "commit:9d1f776c9a7f6e561b079eeae980237116b2605c",
@@ -377,7 +401,10 @@
     "author": "zshebjtzs",
     "number": 92,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：区域考点经营系统的重要纵向扩展，但属于既有资源模型的专项能力完善，暂不占主页精选位。",
+    "review_note_en": "Archived: a meaningful extension of the regional exam-site operations system, but a focused enhancement to an existing resource model rather than a top-level profile highlight."
   },
   {
     "id": "PR_kwDOWHsYes8AAAABWbXzlw",
@@ -393,7 +420,10 @@
     "author": "zshebjtzs",
     "number": 91,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：补齐区域考点网络中的人员保障链路，是 M3 系列的独立阶段交付；考虑主页已有 M3.15 精选，本项保留普通归档。",
+    "review_note_en": "Archived: completes the staffing-support link in the regional exam-site network as an independent M3 milestone. Kept in the archive because M3.15 already represents this project on the featured profile."
   },
   {
     "id": "commit:8e6d898e16a1df89d140c0a0482ae9d7775ac04c",
@@ -596,7 +626,10 @@
     "author": "zshebjtzs",
     "number": 90,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：是区域组织与考点系统从静态建档走向运营反馈的重要阶段，但在 Balanced 主页策略下不单独占据精选位。",
+    "review_note_en": "Archived: an important step from static regional records toward operational feedback, but not promoted to a featured slot under the balanced profile strategy."
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWW6lQg",
@@ -699,7 +732,9 @@
     "author": "zshebjtzs",
     "number": 96,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该分支 PR 已明确由 TreeGrow PR #97 汇总替代并关闭，相关完整数据管线成果已由 PR #97 单独记录，避免重复计入。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWUQl5g",
@@ -715,7 +750,9 @@
     "author": "zshebjtzs",
     "number": 94,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该分支 PR 已明确由 TreeGrow PR #97 汇总替代并关闭，相关完整数据管线成果已由 PR #97 单独记录，避免重复计入。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWUM61Q",
@@ -731,7 +768,9 @@
     "author": "zshebjtzs",
     "number": 93,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该分支 PR 已明确由 TreeGrow PR #97 汇总替代并关闭，相关完整数据管线成果已由 PR #97 单独记录，避免重复计入。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWUKqGA",
@@ -747,7 +786,9 @@
     "author": "zshebjtzs",
     "number": 91,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该分支 PR 已明确由 TreeGrow PR #97 汇总替代并关闭，相关完整数据管线成果已由 PR #97 单独记录，避免重复计入。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWUFZug",
@@ -763,7 +804,9 @@
     "author": "zshebjtzs",
     "number": 90,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该分支 PR 已明确由 TreeGrow PR #97 汇总替代并关闭，相关完整数据管线成果已由 PR #97 单独记录，避免重复计入。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWUDEGw",
@@ -779,7 +822,9 @@
     "author": "zshebjtzs",
     "number": 89,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该分支 PR 已明确由 TreeGrow PR #97 汇总替代并关闭，相关完整数据管线成果已由 PR #97 单独记录，避免重复计入。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWT-vlA",
@@ -795,7 +840,9 @@
     "author": "zshebjtzs",
     "number": 87,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该分支 PR 已明确由 TreeGrow PR #97 汇总替代并关闭，相关完整数据管线成果已由 PR #97 单独记录，避免重复计入。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWTzfMw",
@@ -811,7 +858,9 @@
     "author": "zshebjtzs",
     "number": 86,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该分支 PR 已明确由 TreeGrow PR #97 汇总替代并关闭，相关完整数据管线成果已由 PR #97 单独记录，避免重复计入。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWUqOrQ",
@@ -913,7 +962,10 @@
     "author": "zshebjtzs",
     "number": 87,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：形成两类 NOI 活动的独立实例与执行链路，属于领域业务扩展；主页精选位留给更具代表性的端到端成果。",
+    "review_note_en": "Archived: establishes separate instances and execution paths for the two NOI event types. A meaningful domain extension, while featured slots remain reserved for more representative end-to-end milestones."
   },
   {
     "id": "PR_kwDOWHsYes8AAAABWT7oQw",
@@ -929,7 +981,10 @@
     "author": "zshebjtzs",
     "number": 85,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：把省选资格、报名、赛事执行与结果报告串成可追溯闭环，是高完成度领域功能；与已有 M3.15 精选保持层级区分。",
+    "review_note_en": "Archived: a well-scoped domain workflow connecting provincial-selection eligibility, registration, event execution, and results. Kept below the already-featured M3.15 milestone."
   },
   {
     "id": "PR_kwDOWHsYes8AAAABWTXcFg",
@@ -961,7 +1016,10 @@
     "author": "zshebjtzs",
     "number": 79,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：为神经网络数据导入前的存档兼容性提供可复现证据矩阵和回归测试；合并目标为 feature/neural-ai，尚非主分支发布。",
+    "review_note_en": "Archived: adds a reproducible evidence matrix and regression tests for save compatibility before neural-data import. Merged into feature/neural-ai, not a main-branch release."
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWTj1eQ",
@@ -977,7 +1035,10 @@
     "author": "zshebjtzs",
     "number": 78,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：强化神经网络数据管线的数据溯源与可审计性；该能力合并至 feature/neural-ai，尚未进入主分支。",
+    "review_note_en": "Archived: strengthens provenance and auditability in the neural-data pipeline. Merged into feature/neural-ai, not main."
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWTf6ww",
