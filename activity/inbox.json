@@ -1,5 +1,39 @@
 [
   {
+    "id": "commit:33b5ea936ee4b7d27a4d2d53c5dfb6919979e115",
+    "source": "github_commit_search",
+    "repository": "zshebjtzs/zshebjtzs",
+    "url": "https://github.com/zshebjtzs/zshebjtzs/commit/33b5ea936ee4b7d27a4d2d53c5dfb6919979e115",
+    "type": "commit",
+    "title": "chore: triage raw commit activity candidates",
+    "description": "chore: triage raw commit activity candidates",
+    "status": "committed",
+    "created_at": "2026-12-13T21:56:41.000+08:00",
+    "updated_at": "2026-12-13T21:56:41.000+08:00",
+    "author": "zshebjtzs",
+    "sha": "33b5ea936ee4b7d27a4d2d53c5dfb6919979e115",
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：主页仓库自身的原始 Commit 仅记录自动审核数据处理过程，不作为独立工程成果公开。"
+  },
+  {
+    "id": "commit:33f647dc1dba828457d38fd90a802820070c00f6",
+    "source": "github_commit_search",
+    "repository": "zshebjtzs/zshebjtzs",
+    "url": "https://github.com/zshebjtzs/zshebjtzs/commit/33f647dc1dba828457d38fd90a802820070c00f6",
+    "type": "commit",
+    "title": "chore: sync reviewed activity decisions",
+    "description": "chore: sync reviewed activity decisions\n\n* chore: sync editorial decisions to activity inbox\n\n* docs: add English titles to reviewed activity records",
+    "status": "committed",
+    "created_at": "2026-12-13T21:54:07.000+08:00",
+    "updated_at": "2026-12-13T21:54:07.000+08:00",
+    "author": "zshebjtzs",
+    "sha": "33f647dc1dba828457d38fd90a802820070c00f6",
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：主页仓库自身的原始 Commit 仅同步既有人工审核决定，不作为独立成果公开。"
+  },
+  {
     "id": "commit:cf232f91d3e31666eab7b28e8d54bc410c447657",
     "source": "github_commit_search",
     "repository": "zshebjtzs/zshebjtzs",
@@ -13,8 +47,8 @@
     "author": "zshebjtzs",
     "sha": "cf232f91d3e31666eab7b28e8d54bc410c447657",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:65cc7ab3753736679aeea188a80e723d5f18188a",
@@ -30,8 +64,8 @@
     "author": "zshebjtzs",
     "sha": "65cc7ab3753736679aeea188a80e723d5f18188a",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:4099e92cc1144995579482b406391d89167fbc0f",
@@ -47,8 +81,134 @@
     "author": "zshebjtzs",
     "sha": "4099e92cc1144995579482b406391d89167fbc0f",
     "review_status": "ignored",
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
+  },
+  {
+    "id": "PR_kwDOTzbhR88AAAABWiKciw",
+    "source": "github",
+    "repository": "zshebjtzs/tree-grow-game",
+    "url": "https://github.com/zshebjtzs/tree-grow-game/pull/103",
+    "type": "pull_request",
+    "title": "refactor: decouple rule events from presentation",
+    "description": "## Summary\n\nBegin Phase 5 — Presentation & Tutorial.\n\n- Separate structured combat fact events from localized presentation copy.\n- Add `ClassicCombatEventPresenter` for Classic-specific combat explanations.\n- Add `RuleEventPresenterRegistry`, resolving presenters by `modeId` and event type.\n- Route the match combat explanation through the registry.\n- Add registry tests and update combat-presentation tests.\n\n## Scope\n\nThis is the first Phase 5 slice only. It does not change Classic rule outcomes,",
+    "status": "open",
+    "created_at": "2026-12-13T16:48:54Z",
+    "updated_at": "2026-12-13T16:49:44Z",
+    "author": "zshebjtzs",
+    "number": 103,
+    "merged": false,
+    "review_status": "archived",
     "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "进行中归档：这是表现层与规则事件解耦的架构切片，但 PR 尚未合并，CI 与浏览器验收仍在进行；仅记录为进行中，不表述为已交付。",
+    "review_note_en": "In progress: an architectural slice separating presentation from rule events. The PR is still open, CI is running, and browser acceptance is pending; this is not described as completed delivery."
+  },
+  {
+    "id": "PR_kwDOTzbhR88AAAABStmB_g",
+    "source": "github",
+    "repository": "zshebjtzs/tree-grow-game",
+    "url": "https://github.com/zshebjtzs/tree-grow-game/pull/45",
+    "type": "pull_request",
+    "title": "[TreeGrow 2.0] Neural AI development",
+    "description": "## 概述\n\n这是 TreeGrow 2.0 神经网络与混合搜索系统的长期集成 PR。\n\n本分支从 `develop-2.0` 创建，后续神经网络相关开发持续在本分支推进，阶段性提交保留在这里，不直接合并到集成分支。\n\n## 分支约定\n\n- Base：`develop-2.0`（2.0 集成分支）\n- Head：`feature/neural-ai`（神经网络长期开发分支）\n- `main`：当前冻结，不接收本轮神经网络开发内容。\n- 本 PR 在神经网络整体开发、集成测试和验收完成前保持 Draft，不提前合并。\n- N1-A 至 N1-D 的数据基础阶段均已完成；后续 N2-N6 等神经网络相关工作持续在本分支推进。\n\n## 已包含内容\n\n### N1-A — Dataset Schema v1\n- 定义样本身份、规则/地图/特征版本、来源、地图拓扑、GameState、合法行动和标签契约。\n- 明确教师估值不是真实胜率，chosen-action 不得伪装成搜索访问分布。\n- 明确真实存档导入前剔除非必要个人信息。\n\n### N1-B — Position Suite v1\n- ",
+    "status": "open",
+    "created_at": "2026-11-29T12:32:33Z",
+    "updated_at": "2026-12-13T16:46:12Z",
+    "author": "zshebjtzs",
+    "number": 45,
+    "merged": false,
+    "review_status": "featured",
+    "review_note": "按用户确认列为进行中精选。技术价值在于将 TreeGrow 2.0 神经网络工作拆分为数据契约、数据集管线、图特征编码、训练环境与基线等可验证阶段；明确标注模型尚未训练、尚未接入正式运行时，不将基础设施进展表述为已交付 AI。",
+    "featured": true
+  },
+  {
+    "id": "PR_kwDOTzbhR88AAAABWgaSsQ",
+    "source": "github",
+    "repository": "zshebjtzs/tree-grow-game",
+    "url": "https://github.com/zshebjtzs/tree-grow-game/pull/102",
+    "type": "pull_request",
+    "title": "feat: decouple persistence and replay validation",
+    "description": "## Summary\n\nImplement the core Persistence & Replay decoupling work for Phase 4.\n\n- Upgrade new save writes to schema v3 with explicit `modeId`, `rulesetId`, `rulesVersion`, and `engineVersion`, independent from map-generator version.\n- Migrate known legacy v1/v2 and schema-less payloads to a marked Classic identity without mutating source data; reject partial v3 identities.\n- Bind MatchHistory and ReplaySession metadata to the ruleset identity/version.\n- Split generic save/history integrity che",
+    "status": "merged",
+    "created_at": "2026-12-13T13:45:01Z",
+    "updated_at": "2026-12-13T16:46:00Z",
+    "author": "zshebjtzs",
+    "number": 102,
+    "merged": true,
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：跨存档、回放与撤销策略的架构边界重构，具备自动化和手动验收证据；明确标注目前仅合并至 develop-2.0。",
+    "review_note_en": "Archived: a substantial architecture refactor across saves, replay, and undo policies with automated and manual acceptance evidence. Explicitly recorded as merged into develop-2.0, not main."
+  },
+  {
+    "id": "PR_kwDOV88D288AAAABWghbXg",
+    "source": "github",
+    "repository": "zshebjtzs/zshebjtzs",
+    "url": "https://github.com/zshebjtzs/zshebjtzs/pull/20",
+    "type": "pull_request",
+    "title": "chore: triage raw commit activity candidates",
+    "description": "Triage low-level activity events from the initial backfill without deleting any source data.\n\n- Mark 778 raw commit events as ignored for individual profile publication. Project outcomes are represented at the PR/release/milestone level to avoid exposing hundreds of granular implementation commits as separate achievements.\n- Mark 3 review events as ignored because they have no PR URL or substantive description to verify.\n- Preserve all original event records and add an explicit editorial note ex",
+    "status": "merged",
+    "created_at": "2026-12-13T13:56:31Z",
+    "updated_at": "2026-12-13T13:56:42Z",
+    "author": "zshebjtzs",
+    "number": 20,
+    "merged": true,
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该 PR 仅批量整理原始活动噪声并保留数据，不属于需要在个人主页展示的独立产品或工程成果。"
+  },
+  {
+    "id": "commit:1a11741892cd27dc4ede7ab5ba695598a073858d",
+    "source": "github_commit_search",
+    "repository": "zshebjtzs/zshebjtzs",
+    "url": "https://github.com/zshebjtzs/zshebjtzs/commit/1a11741892cd27dc4ede7ab5ba695598a073858d",
+    "type": "commit",
+    "title": "chore: refresh bilingual profile visuals and stats",
+    "description": "chore: refresh bilingual profile visuals and stats",
+    "status": "committed",
+    "created_at": "2026-12-13T13:54:25.000Z",
+    "updated_at": "2026-12-13T13:54:25.000Z",
+    "author": "zshebjtzs",
+    "sha": "1a11741892cd27dc4ede7ab5ba695598a073858d",
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：主页仓库自动生成的统计与视觉资源刷新属于发布维护过程，不单独展示。"
+  },
+  {
+    "id": "PR_kwDOV88D288AAAABWgfggA",
+    "source": "github",
+    "repository": "zshebjtzs/zshebjtzs",
+    "url": "https://github.com/zshebjtzs/zshebjtzs/pull/19",
+    "type": "pull_request",
+    "title": "chore: sync reviewed activity decisions",
+    "description": "Synchronize the first weighted editorial review across the canonical records and collection inbox.\n\n- Mark the six reviewed PR candidates as featured/archived in `activity/inbox.json`, so the next normalization run preserves the decisions instead of reopening them as pending.\n- Add English titles for the two Chinese OI Association Simulator entries so the English profile and archive remain fully localized.\n- No new activity is promoted and no existing editorial decisions are changed.",
+    "status": "merged",
+    "created_at": "2026-12-13T13:53:27Z",
+    "updated_at": "2026-12-13T13:54:08Z",
+    "author": "zshebjtzs",
+    "number": 19,
+    "merged": true,
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该 PR 仅同步已确认的编辑审核状态和英文标题，不构成独立工程成果。"
+  },
+  {
+    "id": "commit:646e3db1e3b8fc4e8cc88ac9ba374ae477dfd3d2",
+    "source": "github_commit_search",
+    "repository": "zshebjtzs/zshebjtzs",
+    "url": "https://github.com/zshebjtzs/zshebjtzs/commit/646e3db1e3b8fc4e8cc88ac9ba374ae477dfd3d2",
+    "type": "commit",
+    "title": "chore: refresh bilingual profile visuals and stats",
+    "description": "chore: refresh bilingual profile visuals and stats",
+    "status": "committed",
+    "created_at": "2026-12-13T13:51:36.000Z",
+    "updated_at": "2026-12-13T13:51:36.000Z",
+    "author": "zshebjtzs",
+    "sha": "646e3db1e3b8fc4e8cc88ac9ba374ae477dfd3d2",
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：主页仓库自动生成的统计与视觉资源刷新属于发布维护过程，不单独展示。"
   },
   {
     "id": "commit:249345f1a2c7a8ef5c4133bbccbb94ff92766343",
@@ -64,8 +224,8 @@
     "author": "zshebjtzs",
     "sha": "249345f1a2c7a8ef5c4133bbccbb94ff92766343",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:756beb03ed0d661615e0f4ac15954f9500bb178f",
@@ -81,8 +241,8 @@
     "author": "zshebjtzs",
     "sha": "756beb03ed0d661615e0f4ac15954f9500bb178f",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "PR_kwDOV88D288AAAABWgI3hg",
@@ -98,7 +258,10 @@
     "author": "zshebjtzs",
     "number": 17,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：修复增量采集检查点的跨运行持久化问题，减少定时任务重复回填；属于重要自动化基础设施维护，不占主页精选位。",
+    "review_note_en": "Archived: fixes cross-run persistence of the incremental collection checkpoint and prevents repeated scheduled backfills. Important automation maintenance, but not a top-level profile highlight."
   },
   {
     "id": "commit:4085e6fdec98cf83a76b14f98e3a2750534ee549",
@@ -114,8 +277,8 @@
     "author": "zshebjtzs",
     "sha": "4085e6fdec98cf83a76b14f98e3a2750534ee549",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "PR_kwDOV88D288AAAABWf-Fdw",
@@ -131,7 +294,10 @@
     "author": "zshebjtzs",
     "number": 16,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：主页维护系统的重要工程修复，改善增量采集完整性与失败恢复能力，但属于基础设施维护，不占主页精选位。",
+    "review_note_en": "Archived: an important engineering fix to the profile-maintenance pipeline, improving incremental collection completeness and failure recovery without warranting a top-level highlight."
   },
   {
     "id": "commit:9d1f776c9a7f6e561b079eeae980237116b2605c",
@@ -147,8 +313,8 @@
     "author": "zshebjtzs",
     "sha": "9d1f776c9a7f6e561b079eeae980237116b2605c",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:c17e07a0ce82300bf03f5fb4d9f9d69905fd1d52",
@@ -164,8 +330,8 @@
     "author": "zshebjtzs",
     "sha": "c17e07a0ce82300bf03f5fb4d9f9d69905fd1d52",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWcgzHg",
@@ -182,8 +348,8 @@
     "number": 101,
     "merged": true,
     "review_status": "archived",
-    "featured": false,
-    "review_note": "普通归档：较大规模的 UI/交互工程改造，有 CI 与 Windows 冒烟测试证据；作为 develop-2.0 阶段性成果保留，不提前表述为主分支发行。"
+    "review_note": "普通归档：较大规模的 UI/交互工程改造，有 CI 与 Windows 冒烟测试证据；作为 develop-2.0 阶段性成果保留，不提前表述为主分支发行。",
+    "featured": false
   },
   {
     "id": "PR_kwDOWHsYes8AAAABWcjaLg",
@@ -200,8 +366,8 @@
     "number": 94,
     "merged": true,
     "review_status": "archived",
-    "featured": false,
-    "review_note": "普通归档：是区域考点系统的重要纵向完善，但属于既有经营系统的专项能力扩展，暂不占主页精选位。"
+    "review_note": "普通归档：是区域考点系统的重要纵向完善，但属于既有经营系统的专项能力扩展，暂不占主页精选位。",
+    "featured": false
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWcApFw",
@@ -218,8 +384,8 @@
     "number": 99,
     "merged": true,
     "review_status": "archived",
-    "featured": false,
-    "review_note": "普通归档：对局体验与持久化链路的完整功能增量，具备自动化及手动验收证据；目前位于 develop-2.0。"
+    "review_note": "普通归档：对局体验与持久化链路的完整功能增量，具备自动化及手动验收证据；目前位于 develop-2.0。",
+    "featured": false
   },
   {
     "id": "PR_kwDOWHsYes8AAAABWbkGlw",
@@ -235,7 +401,10 @@
     "author": "zshebjtzs",
     "number": 92,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：区域考点经营系统的重要纵向扩展，但属于既有资源模型的专项能力完善，暂不占主页精选位。",
+    "review_note_en": "Archived: a meaningful extension of the regional exam-site operations system, but a focused enhancement to an existing resource model rather than a top-level profile highlight."
   },
   {
     "id": "PR_kwDOWHsYes8AAAABWbXzlw",
@@ -251,7 +420,10 @@
     "author": "zshebjtzs",
     "number": 91,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：补齐区域考点网络中的人员保障链路，是 M3 系列的独立阶段交付；考虑主页已有 M3.15 精选，本项保留普通归档。",
+    "review_note_en": "Archived: completes the staffing-support link in the regional exam-site network as an independent M3 milestone. Kept in the archive because M3.15 already represents this project on the featured profile."
   },
   {
     "id": "commit:8e6d898e16a1df89d140c0a0482ae9d7775ac04c",
@@ -267,8 +439,8 @@
     "author": "zshebjtzs",
     "sha": "8e6d898e16a1df89d140c0a0482ae9d7775ac04c",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:e7fc69c4f3324ccdaba70b1d8aa8e3a5be36a0ab",
@@ -284,8 +456,8 @@
     "author": "zshebjtzs",
     "sha": "e7fc69c4f3324ccdaba70b1d8aa8e3a5be36a0ab",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:d68c0ec18516d9cacc95bce5105ceefcb5440948",
@@ -301,8 +473,8 @@
     "author": "zshebjtzs",
     "sha": "d68c0ec18516d9cacc95bce5105ceefcb5440948",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:3ea8c00695f6ad79b2c83a8b8b1bd34372c371b3",
@@ -318,8 +490,8 @@
     "author": "zshebjtzs",
     "sha": "3ea8c00695f6ad79b2c83a8b8b1bd34372c371b3",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:e738ac1f2c372b3b46f02d2c49c6ee47128b7af1",
@@ -335,8 +507,8 @@
     "author": "zshebjtzs",
     "sha": "e738ac1f2c372b3b46f02d2c49c6ee47128b7af1",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:d075dfdd7ff33827ea464c419e6d24ccb7daa6f3",
@@ -352,8 +524,8 @@
     "author": "zshebjtzs",
     "sha": "d075dfdd7ff33827ea464c419e6d24ccb7daa6f3",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:60e72a6be6b8f3d9f5b4800daf1e809e273dda1f",
@@ -369,8 +541,8 @@
     "author": "zshebjtzs",
     "sha": "60e72a6be6b8f3d9f5b4800daf1e809e273dda1f",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:4156ff558dc811d4c649b9e7688cc1302b1b4259",
@@ -386,8 +558,8 @@
     "author": "zshebjtzs",
     "sha": "4156ff558dc811d4c649b9e7688cc1302b1b4259",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:7c46efa004e359bb40579184f66726d4fc176605",
@@ -403,8 +575,8 @@
     "author": "zshebjtzs",
     "sha": "7c46efa004e359bb40579184f66726d4fc176605",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:9d9c152478863af129b443da6fb4c21d90bb6373",
@@ -420,8 +592,8 @@
     "author": "zshebjtzs",
     "sha": "9d9c152478863af129b443da6fb4c21d90bb6373",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:7db739cbd3bebccde00e21a00029dbff8e654ae2",
@@ -437,8 +609,8 @@
     "author": "zshebjtzs",
     "sha": "7db739cbd3bebccde00e21a00029dbff8e654ae2",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "PR_kwDOWHsYes8AAAABWXCifQ",
@@ -454,7 +626,10 @@
     "author": "zshebjtzs",
     "number": 90,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：是区域组织与考点系统从静态建档走向运营反馈的重要阶段，但在 Balanced 主页策略下不单独占据精选位。",
+    "review_note_en": "Archived: an important step from static regional records toward operational feedback, but not promoted to a featured slot under the balanced profile strategy."
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWW6lQg",
@@ -471,8 +646,8 @@
     "number": 98,
     "merged": true,
     "review_status": "archived",
-    "featured": false,
-    "review_note": "普通归档：完成度较高的通用设置系统，验证覆盖自动化测试与构建；仍处于 develop-2.0 集成分支。"
+    "review_note": "普通归档：完成度较高的通用设置系统，验证覆盖自动化测试与构建；仍处于 develop-2.0 集成分支。",
+    "featured": false
   },
   {
     "id": "commit:bafc4843b15a4a21aa75236c8910c916695e587e",
@@ -488,8 +663,8 @@
     "author": "zshebjtzs",
     "sha": "bafc4843b15a4a21aa75236c8910c916695e587e",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:e60de3fe6be9a77f716928ec416492af21be3c81",
@@ -505,8 +680,8 @@
     "author": "zshebjtzs",
     "sha": "e60de3fe6be9a77f716928ec416492af21be3c81",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:81f861b93eaed17f5c48947073c928849ac22465",
@@ -522,8 +697,8 @@
     "author": "zshebjtzs",
     "sha": "81f861b93eaed17f5c48947073c928849ac22465",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "PR_kwDOWHsYes8AAAABWU9m2w",
@@ -540,25 +715,7 @@
     "number": 89,
     "merged": true,
     "review_status": "featured",
-    "featured": true,
-    "review_note": "权重评估后精选：工程交付、领域建模与跨阶段约束均有明确成果；将国家队培养和 IOI 派队从概念推进为可追溯的持久化业务闭环。主分支已合并，桌面端专项验收仍未完成。"
-  },
-  {
-    "id": "PR_kwDOTzbhR88AAAABStmB_g",
-    "source": "github",
-    "repository": "zshebjtzs/tree-grow-game",
-    "url": "https://github.com/zshebjtzs/tree-grow-game/pull/45",
-    "type": "pull_request",
-    "title": "[TreeGrow 2.0] Neural AI development",
-    "description": "## 概述\n\n这是 TreeGrow 2.0 神经网络与混合搜索系统的长期集成 PR。\n\n本分支从 `develop-2.0` 创建，后续神经网络相关开发持续在本分支推进，阶段性提交保留在这里，不直接合并到集成分支。\n\n## 分支约定\n\n- Base：`develop-2.0`（2.0 集成分支）\n- Head：`feature/neural-ai`（神经网络长期开发分支）\n- `main`：当前冻结，不接收本轮神经网络开发内容。\n- 本 PR 在神经网络整体开发、集成测试和验收完成前保持 Draft，不提前合并。\n- N1-A 至 N1-D 的数据基础阶段均已完成；后续 N2-N6 等神经网络相关工作持续在本分支推进。\n\n## 已包含内容\n\n### N1-A — Dataset Schema v1\n- 定义样本身份、规则/地图/特征版本、来源、地图拓扑、GameState、合法行动和标签契约。\n- 明确教师估值不是真实胜率，chosen-action 不得伪装成搜索访问分布。\n- 明确真实存档导入前剔除非必要个人信息。\n\n### N1-B — Position Suite v1\n- ",
-    "status": "open",
-    "created_at": "2026-11-29T12:32:33Z",
-    "updated_at": "2026-12-12T16:18:05Z",
-    "author": "zshebjtzs",
-    "number": 45,
-    "merged": false,
-    "review_status": "featured",
-    "review_note": "按用户确认列为进行中精选。技术价值在于将 TreeGrow 2.0 神经网络工作拆分为数据契约、数据集管线、图特征编码、训练环境与基线等可验证阶段；明确标注模型尚未训练、尚未接入正式运行时，不将基础设施进展表述为已交付 AI。",
+    "review_note": "权重评估后精选：工程交付、领域建模与跨阶段约束均有明确成果；将国家队培养和 IOI 派队从概念推进为可追溯的持久化业务闭环。主分支已合并，桌面端专项验收仍未完成。",
     "featured": true
   },
   {
@@ -575,7 +732,9 @@
     "author": "zshebjtzs",
     "number": 96,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该分支 PR 已明确由 TreeGrow PR #97 汇总替代并关闭，相关完整数据管线成果已由 PR #97 单独记录，避免重复计入。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWUQl5g",
@@ -591,7 +750,9 @@
     "author": "zshebjtzs",
     "number": 94,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该分支 PR 已明确由 TreeGrow PR #97 汇总替代并关闭，相关完整数据管线成果已由 PR #97 单独记录，避免重复计入。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWUM61Q",
@@ -607,7 +768,9 @@
     "author": "zshebjtzs",
     "number": 93,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该分支 PR 已明确由 TreeGrow PR #97 汇总替代并关闭，相关完整数据管线成果已由 PR #97 单独记录，避免重复计入。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWUKqGA",
@@ -623,7 +786,9 @@
     "author": "zshebjtzs",
     "number": 91,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该分支 PR 已明确由 TreeGrow PR #97 汇总替代并关闭，相关完整数据管线成果已由 PR #97 单独记录，避免重复计入。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWUFZug",
@@ -639,7 +804,9 @@
     "author": "zshebjtzs",
     "number": 90,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该分支 PR 已明确由 TreeGrow PR #97 汇总替代并关闭，相关完整数据管线成果已由 PR #97 单独记录，避免重复计入。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWUDEGw",
@@ -655,7 +822,9 @@
     "author": "zshebjtzs",
     "number": 89,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该分支 PR 已明确由 TreeGrow PR #97 汇总替代并关闭，相关完整数据管线成果已由 PR #97 单独记录，避免重复计入。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWT-vlA",
@@ -671,7 +840,9 @@
     "author": "zshebjtzs",
     "number": 87,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该分支 PR 已明确由 TreeGrow PR #97 汇总替代并关闭，相关完整数据管线成果已由 PR #97 单独记录，避免重复计入。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWTzfMw",
@@ -687,7 +858,9 @@
     "author": "zshebjtzs",
     "number": 86,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "忽略：该分支 PR 已明确由 TreeGrow PR #97 汇总替代并关闭，相关完整数据管线成果已由 PR #97 单独记录，避免重复计入。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWUqOrQ",
@@ -704,8 +877,8 @@
     "number": 97,
     "merged": true,
     "review_status": "archived",
-    "featured": false,
-    "review_note": "普通归档：神经网络 AI 数据管线的实质性进展，但合并目标是 feature/neural-ai，且尚未进入模型训练与运行时接入阶段。"
+    "review_note": "普通归档：神经网络 AI 数据管线的实质性进展，但合并目标是 feature/neural-ai，且尚未进入模型训练与运行时接入阶段。",
+    "featured": false
   },
   {
     "id": "commit:7b45e22df2fcebe669f6790636fe952514aec422",
@@ -721,8 +894,8 @@
     "author": "zshebjtzs",
     "sha": "7b45e22df2fcebe669f6790636fe952514aec422",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:bc2fd9951e42ddde8168366804812ecdbf49d49f",
@@ -738,8 +911,8 @@
     "author": "zshebjtzs",
     "sha": "bc2fd9951e42ddde8168366804812ecdbf49d49f",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:9926464046edf766ddf41e733ab182b7c9ad855f",
@@ -755,8 +928,8 @@
     "author": "zshebjtzs",
     "sha": "9926464046edf766ddf41e733ab182b7c9ad855f",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "commit:63a784df2522b8ad0002f3ee15ac9feb2f741d37",
@@ -772,8 +945,8 @@
     "author": "zshebjtzs",
     "sha": "63a784df2522b8ad0002f3ee15ac9feb2f741d37",
     "review_status": "ignored",
-    "featured": false,
-    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。"
+    "review_note": "原始 Commit 属于细粒度实现记录，不单独进入主页活动档案；相关成果优先由经过审核的 PR、Release 或项目里程碑呈现。若发现未被其他记录覆盖的重大独立提交，可在后续单独复核。",
+    "featured": false
   },
   {
     "id": "PR_kwDOWHsYes8AAAABWUT-KA",
@@ -789,7 +962,10 @@
     "author": "zshebjtzs",
     "number": 87,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：形成两类 NOI 活动的独立实例与执行链路，属于领域业务扩展；主页精选位留给更具代表性的端到端成果。",
+    "review_note_en": "Archived: establishes separate instances and execution paths for the two NOI event types. A meaningful domain extension, while featured slots remain reserved for more representative end-to-end milestones."
   },
   {
     "id": "PR_kwDOWHsYes8AAAABWT7oQw",
@@ -805,7 +981,10 @@
     "author": "zshebjtzs",
     "number": 85,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：把省选资格、报名、赛事执行与结果报告串成可追溯闭环，是高完成度领域功能；与已有 M3.15 精选保持层级区分。",
+    "review_note_en": "Archived: a well-scoped domain workflow connecting provincial-selection eligibility, registration, event execution, and results. Kept below the already-featured M3.15 milestone."
   },
   {
     "id": "PR_kwDOWHsYes8AAAABWTXcFg",
@@ -837,7 +1016,10 @@
     "author": "zshebjtzs",
     "number": 79,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：为神经网络数据导入前的存档兼容性提供可复现证据矩阵和回归测试；合并目标为 feature/neural-ai，尚非主分支发布。",
+    "review_note_en": "Archived: adds a reproducible evidence matrix and regression tests for save compatibility before neural-data import. Merged into feature/neural-ai, not a main-branch release."
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWTj1eQ",
@@ -853,7 +1035,10 @@
     "author": "zshebjtzs",
     "number": 78,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "普通归档：强化神经网络数据管线的数据溯源与可审计性；该能力合并至 feature/neural-ai，尚未进入主分支。",
+    "review_note_en": "Archived: strengthens provenance and auditability in the neural-data pipeline. Merged into feature/neural-ai, not main."
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWTf6ww",
