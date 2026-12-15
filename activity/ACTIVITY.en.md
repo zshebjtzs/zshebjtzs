@@ -2,6 +2,62 @@
 
 Only reviewed records are included.
 
+## 2026-12-14 — [Decouple rule events from presentation](https://github.com/zshebjtzs/tree-grow-game/pull/103)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Begins the first Phase 5 (Presentation & Tutorial) slice by separating structured combat fact events from localized presentation copy. Adds a Classic-specific combat-event presenter and a registry that resolves presenters by modeId and event type, then routes match explanations through it. The PR remains open; CI is still running and browser acceptance is pending. It does not change Classic rule outcomes, tutorial runtime ownership, or neural-AI behavior.
+
+> In progress: an architectural slice separating presentation from rule events. The PR is still open, CI is running, and browser acceptance is pending; this is not described as completed delivery.
+
+## 2026-12-13 — [M3.16: Regional operations and exam-site network](https://github.com/zshebjtzs/OI-association-simulator/pull/90)
+
+**Repository:** zshebjtzs/OI-association-simulator
+
+Builds on provincial organizations, persistent site profiles, and event-site assignments to turn the regional network into an operational system. Adds site operating capabilities and links event feedback and execution status back to regional operations. Merged into main.
+
+> Archived: an important step from static regional records toward operational feedback, but not promoted to a featured slot under the balanced profile strategy.
+
+## 2026-12-13 — [M3.17: Site-level staffing and operational support](https://github.com/zshebjtzs/OI-association-simulator/pull/91)
+
+**Repository:** zshebjtzs/OI-association-simulator
+
+Refines event-level staffing into traceable site-level operational assignments. Each site can expose required support, assigned staff, and gaps, while pre-execution checks rely on actual staffing records. Merged into main.
+
+> Archived: completes the staffing-support link in the regional exam-site network as an independent M3 milestone. Kept in the archive because M3.15 already represents this project on the featured profile.
+
+## 2026-12-13 — [M3.18: Site resource allocation and maintenance-cost attribution](https://github.com/zshebjtzs/OI-association-simulator/pull/92)
+
+**Repository:** zshebjtzs/OI-association-simulator
+
+Adds explicit capacity allocations from equipment and venue resource pools to individual exam sites, with monthly maintenance costs attributed by site. Supports many-to-many pool/site mappings while preserving pool totals, event reservations, and financial-ledger consistency. Merged into main.
+
+> Archived: a meaningful extension of the regional exam-site operations system, but a focused enhancement to an existing resource model rather than a top-level profile highlight.
+
+## 2026-12-13 — [Harden profile activity collection and publishing](https://github.com/zshebjtzs/zshebjtzs/pull/16)
+
+**Repository:** zshebjtzs/zshebjtzs
+
+Hardens the profile activity pipeline with paginated Issue/PR and commit searches, completeness checks, a two-day overlap window, commit candidate collection, and checkpoint persistence only after a complete successful run. Merged into main.
+
+> Archived: an important engineering fix to the profile-maintenance pipeline, improving incremental collection completeness and failure recovery without warranting a top-level highlight.
+
+## 2026-12-13 — [Persist activity sync checkpoints across runs](https://github.com/zshebjtzs/zshebjtzs/pull/17)
+
+**Repository:** zshebjtzs/zshebjtzs
+
+Persists the activity collector's incremental sync checkpoint independently in Actions Cache. Each run restores the latest checkpoint and saves a new one only after successful collection, preventing full-history backfills while the automated review PR is still open. Merged into main.
+
+> Archived: fixes cross-run persistence of the incremental collection checkpoint and prevents repeated scheduled backfills. Important automation maintenance, but not a top-level profile highlight.
+
+## 2026-12-13 — [Decouple persistence and replay validation](https://github.com/zshebjtzs/tree-grow-game/pull/102)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Decouples persistence and replay validation. New saves use schema v3 with explicit mode, ruleset, rules-version, and engine-version identity; known legacy payloads migrate to a marked Classic identity. Generic integrity checks are separated from Classic-specific semantic validation, with registries selecting replay validators and undo policies by persisted identity. Automated tests, build, Pages verification, performance baselines, the Windows smoke test, and user-confirmed interactive acceptance passed. Merged into develop-2.0, not main.
+
+> Archived: a substantial architecture refactor across saves, replay, and undo policies with automated and manual acceptance evidence. Explicitly recorded as merged into develop-2.0, not main.
+
 ## 2026-12-13 — [M3.19: Site hosting history and execution-readiness snapshots](https://github.com/zshebjtzs/OI-association-simulator/pull/94)
 
 **Repository:** zshebjtzs/OI-association-simulator
@@ -25,6 +81,38 @@ Adds configurable chess clocks to matches, integrating clock modes, persisted ti
 Reworks the live-match and replay screens into a map-centered workspace with collapsible, resizable sidebars, persistent layout preferences, a contextual HUD, replay zoom controls, and adaptive compact layouts. Adds pointer/keyboard resizing and touch pan/pinch gestures while preserving single-finger game interaction. CI and the Windows smoke test passed. Merged into develop-2.0, not main; game rules and AI behavior were unchanged.
 
 > Archived: a substantial UI and interaction refactor with CI and Windows smoke-test evidence. Preserved as a develop-2.0 milestone without implying a main-branch release.
+
+## 2026-12-12 — [Preserve raw-save provenance in neural dataset imports](https://github.com/zshebjtzs/tree-grow-game/pull/78)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Preserves byte-level provenance for historical-save dataset imports. It computes SHA-256 before decoding, records file size and encoding, attaches raw-save identity to derived samples, and retains source metadata for compatibility-rejected or malformed inputs. Merged into feature/neural-ai.
+
+> Archived: strengthens provenance and auditability in the neural-data pipeline. Merged into feature/neural-ai, not main.
+
+## 2026-12-12 — [Codify historical-save compatibility evidence matrix](https://github.com/zshebjtzs/tree-grow-game/pull/79)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Makes the historical-save compatibility evidence matrix machine-readable and regression-tested across synthetic schema-v2 complete histories, a v1.7.0 snapshot example, schema-v1 migration-only coverage, and unsupported-schema rejection. It distinguishes real observations from synthetic coverage. Merged into feature/neural-ai.
+
+> Archived: adds a reproducible evidence matrix and regression tests for save compatibility before neural-data import. Merged into feature/neural-ai, not a main-branch release.
+
+## 2026-12-12 — [M3.13: Provincial-selection events and registration/results](https://github.com/zshebjtzs/OI-association-simulator/pull/85)
+
+**Repository:** zshebjtzs/OI-association-simulator
+
+Connects provincial-selection event instances with formal and experience registration/results. Province, participant identity, eligibility evidence, and event identity are frozen at registration; results link to the corresponding event and post-event report. SaveFile v27→v28 migration preserves historical-data boundaries. Merged into main.
+
+> Archived: a well-scoped domain workflow connecting provincial-selection eligibility, registration, event execution, and results. Kept below the already-featured M3.15 milestone.
+
+## 2026-12-12 — [M3.14: Separate NOI and summer-camp event instances](https://github.com/zshebjtzs/OI-association-simulator/pull/87)
+
+**Repository:** zshebjtzs/OI-association-simulator
+
+Creates separate event instances for the formal NOI and summer-camp experience events. They share a problem-setting project but independently freeze demand forecasts, staffing, sites, execution, and post-event reports, while sharing common resource reservations. Merged into main.
+
+> Archived: establishes separate instances and execution paths for the two NOI event types. A meaningful domain extension, while featured slots remain reserved for more representative end-to-end milestones.
 
 ## 2026-12-12 — [M3.15: National-team development and IOI delegation workflow](https://github.com/zshebjtzs/OI-association-simulator/pull/89)
 

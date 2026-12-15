@@ -2,6 +2,62 @@
 
 仅收录已审核记录。
 
+## 2026-12-14 — [refactor: decouple rule events from presentation](https://github.com/zshebjtzs/tree-grow-game/pull/103)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+启动 Phase 5「表现与教程」的首个切片：将结构化战斗事实事件与本地化展示文案分离，新增 Classic 专用战斗事件 Presenter 和按 modeId/事件类型解析的 Presenter Registry，并将对局战斗说明接入注册表。该 PR 仍开放，CI 正在运行，尚未完成浏览器验收；不改变 Classic 规则结果、教程运行时归属或神经网络 AI 行为。
+
+> 进行中归档：这是表现层与规则事件解耦的架构切片，但 PR 尚未合并，CI 与浏览器验收仍在进行；仅记录为进行中，不表述为已交付。
+
+## 2026-12-13 — [【M3.16】考点运营与区域组织能力深化](https://github.com/zshebjtzs/OI-association-simulator/pull/90)
+
+**仓库：** zshebjtzs/OI-association-simulator
+
+在省级组织、长期考点档案和赛事考点分配基础上，将区域网络升级为可持续运营系统，加入考点运营能力、赛事反馈联动与执行状态影响，使区域组织不再只是静态资料。PR 已合并至 main。
+
+> 普通归档：是区域组织与考点系统从静态建档走向运营反馈的重要阶段，但在 Balanced 主页策略下不单独占据精选位。
+
+## 2026-12-13 — [【M3.17】考点级人员保障联动](https://github.com/zshebjtzs/OI-association-simulator/pull/91)
+
+**仓库：** zshebjtzs/OI-association-simulator
+
+将赛事级人员排班细化为可追溯的考点级现场保障分配，使每个考点能够查看保障需求、已安排人员与缺口，并让赛事执行前校验依赖真实排班记录。PR 已合并至 main。
+
+> 普通归档：补齐区域考点网络中的人员保障链路，是 M3 系列的独立阶段交付；考虑主页已有 M3.15 精选，本项保留普通归档。
+
+## 2026-12-13 — [【M3.18】考点设备/场地资源映射与维护成本联动](https://github.com/zshebjtzs/OI-association-simulator/pull/92)
+
+**仓库：** zshebjtzs/OI-association-simulator
+
+为设备与场地资源池建立到具体考点的显式容量分配，并将月度维护成本按站点分配归属；支持资源池与考点多对多映射，同时保持资源池总量、赛事资源预留和财务账本一致。PR 已合并至 main。
+
+> 普通归档：区域考点经营系统的重要纵向扩展，但属于既有资源模型的专项能力完善，暂不占主页精选位。
+
+## 2026-12-13 — [fix: harden profile activity collection and publishing](https://github.com/zshebjtzs/zshebjtzs/pull/16)
+
+**仓库：** zshebjtzs/zshebjtzs
+
+补强主页活动数据管线：对 Issue/PR 与 Commit 搜索进行分页并检查结果完整性，加入两日重叠增量窗口，补充 Commit 候选采集，并仅在完整成功后保存检查点。PR 已合并至 main。
+
+> 普通归档：主页维护系统的重要工程修复，改善增量采集完整性与失败恢复能力，但属于基础设施维护，不占主页精选位。
+
+## 2026-12-13 — [fix: persist activity sync checkpoint across runs](https://github.com/zshebjtzs/zshebjtzs/pull/17)
+
+**仓库：** zshebjtzs/zshebjtzs
+
+将活动采集器的增量同步检查点独立持久化到 Actions Cache：运行前恢复最近检查点，仅在采集成功后保存新检查点，避免自动审核 PR 尚未合并时重复执行完整历史回填。PR 已合并至 main。
+
+> 普通归档：修复增量采集检查点的跨运行持久化问题，减少定时任务重复回填；属于重要自动化基础设施维护，不占主页精选位。
+
+## 2026-12-13 — [feat: decouple persistence and replay validation](https://github.com/zshebjtzs/tree-grow-game/pull/102)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+完成持久化与回放验证解耦：新存档采用带 modeId、rulesetId、rulesVersion 和 engineVersion 的 schema v3；旧 v1/v2 与无 schema 数据迁移为明确的 Classic 身份；通用完整性检查与 Classic 语义验证分离，并通过 ReplayValidatorRegistry、UndoPolicyRegistry 按持久化身份选择验证和撤销策略。自动化测试、构建、Pages 验证、性能基线、Windows Smoke Test 与用户确认的交互验收均通过。PR 已合并至 develop-2.0，尚未合并至 main。
+
+> 普通归档：跨存档、回放与撤销策略的架构边界重构，具备自动化和手动验收证据；明确标注目前仅合并至 develop-2.0。
+
 ## 2026-12-13 — [【M3.19】考点承办历史与执行准备快照](https://github.com/zshebjtzs/OI-association-simulator/pull/94)
 
 **仓库：** zshebjtzs/OI-association-simulator
@@ -25,6 +81,38 @@
 重构实时对局与回放工作区：采用以地图为中心的三栏布局，加入可折叠/拖动调整的侧栏、持久化布局偏好、上下文 HUD、回放缩放控制和自适应紧凑布局；同时支持键盘/指针调整及触屏平移、双指缩放。CI 与 Windows Smoke Test 均通过。PR 合并至 develop-2.0，尚未合并至 main；未修改游戏规则或 AI 行为。
 
 > 普通归档：较大规模的 UI/交互工程改造，有 CI 与 Windows 冒烟测试证据；作为 develop-2.0 阶段性成果保留，不提前表述为主分支发行。
+
+## 2026-12-12 — [feat: preserve raw save provenance in neural dataset imports](https://github.com/zshebjtzs/tree-grow-game/pull/78)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+为历史存档数据采集保留原始字节级来源信息：在解码前计算 SHA-256，记录文件大小与编码，并将原始存档哈希、大小和编码附加到派生样本；兼容性拒绝或损坏输入也保留可审计来源信息。PR 已合并至 feature/neural-ai。
+
+> 普通归档：强化神经网络数据管线的数据溯源与可审计性；该能力合并至 feature/neural-ai，尚未进入主分支。
+
+## 2026-12-12 — [test: codify historical save compatibility evidence matrix](https://github.com/zshebjtzs/tree-grow-game/pull/79)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+将历史存档兼容性证据矩阵转为机器可读数据并加入回归测试，覆盖合成 schema-v2 完整历史、v1.7.0 快照示例、schema-v1 仅迁移场景及不支持 schema 拒绝；明确区分真实观察与合成覆盖。PR 已合并至 feature/neural-ai。
+
+> 普通归档：为神经网络数据导入前的存档兼容性提供可复现证据矩阵和回归测试；合并目标为 feature/neural-ai，尚非主分支发布。
+
+## 2026-12-12 — [【M3.13】省选赛事实例化与正式/体验报名结果闭环](https://github.com/zshebjtzs/OI-association-simulator/pull/85)
+
+**仓库：** zshebjtzs/OI-association-simulator
+
+建立省选赛事实例与正式/体验报名结果闭环：省份、身份、资格证据和赛事实例在报名时冻结，结果关联对应赛事实例及赛后报告，并通过 SaveFile v27→v28 迁移保留历史数据边界。PR 已合并至 main。
+
+> 普通归档：把省选资格、报名、赛事执行与结果报告串成可追溯闭环，是高完成度领域功能；与已有 M3.15 精选保持层级区分。
+
+## 2026-12-12 — [M3.14: 实例化 NOI 正式赛与夏令营体验赛](https://github.com/zshebjtzs/OI-association-simulator/pull/87)
+
+**仓库：** zshebjtzs/OI-association-simulator
+
+为 NOI 正式赛与夏令营体验赛建立独立赛事实例，共享命题项目但分别冻结需求预测、人员、考点、执行和赛后报告；公共资源预留可共享，人员与考点分配保持独立。PR 已合并至 main。
+
+> 普通归档：形成两类 NOI 活动的独立实例与执行链路，属于领域业务扩展；主页精选位留给更具代表性的端到端成果。
 
 ## 2026-12-12 — [M3.15: 建立国家队培养与 IOI 派队闭环](https://github.com/zshebjtzs/OI-association-simulator/pull/89)
 
