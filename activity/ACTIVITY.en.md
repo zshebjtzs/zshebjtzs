@@ -1,6 +1,6 @@
 # Activity Archive
 
-Only reviewed records are included.
+仅收录已审核记录。
 
 ## 2026-12-20 — [fix: allow Frontier roots to regrow after cascade destruction](https://github.com/zshebjtzs/tree-grow-game/pull/133)
 
