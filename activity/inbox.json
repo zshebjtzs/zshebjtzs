@@ -13,7 +13,9 @@
     "author": "zshebjtzs",
     "number": 133,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "Frontier 根节点连锁摧毁后的再生规则修复，包含人类操作与 AI 候选生成回归测试；属于已交付模式的针对性缺陷修复，进入普通归档。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABYd5FBw",
@@ -29,7 +31,9 @@
     "author": "zshebjtzs",
     "number": 131,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "featured",
+    "featured": true,
+    "review_note": "Campaign 正式接入主游戏，包含 100 区域地图、动态区域影响与稳定控制、完整轮次及源质经济，并通过测试、构建、Pages 和 Windows 离线启动验证；作为独立游戏模式交付，列为代表性成果。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABYe0AqQ",
@@ -45,7 +49,9 @@
     "author": "zshebjtzs",
     "number": 132,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "Campaign 世界演化系统加入三阶段与四类事件，并通过 649 项测试和构建验证；完整对局人工测试仍待完成，且属于 Campaign 的阶段性扩展，保留普通归档。"
   },
   {
     "id": "commit:87be19d7e650dbe20892c43303746338383c0e54",
@@ -60,7 +66,9 @@
     "updated_at": "2026-12-20T10:10:26.000Z",
     "author": "zshebjtzs",
     "sha": "87be19d7e650dbe20892c43303746338383c0e54",
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "个人主页视觉与统计刷新提交属于主页维护过程记录，不作为独立公开成果。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABYTT67Q",
@@ -76,7 +84,9 @@
     "author": "zshebjtzs",
     "number": 130,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "完成按区域数量自适应的地图尺寸与视口交互，并修复大地图下视口中心定位；621 项测试及构建、Pages、Windows Smoke Test 通过，属于重要工程交付，普通归档。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABYRzh2A",
@@ -92,7 +102,9 @@
     "author": "zshebjtzs",
     "number": 128,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "新增 Single Trunk 独立模式，包含无分叉规则、根节点额外耐久、基地选址、AI、存档与回放支持；作为完整模式交付进入普通归档，避免 TreeGrow 活动精选过度集中。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABYN4e4w",
@@ -108,7 +120,9 @@
     "author": "zshebjtzs",
     "number": 127,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "featured",
+    "featured": true,
+    "review_note": "Frontier 边境争夺模式完成规则核心、动态区域计分、AI、持久化、回放与完整产品集成；CI 574 项测试及 Windows Smoke Test 通过，属于高独立性和高工程交付成果，列为精选。"
   },
   {
     "id": "commit:af66433d5fdf69b2009840bd9a0fa257c0dcc4ff",
@@ -123,7 +137,9 @@
     "updated_at": "2026-12-19T10:04:22.000Z",
     "author": "zshebjtzs",
     "sha": "af66433d5fdf69b2009840bd9a0fa257c0dcc4ff",
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "个人主页视觉与统计刷新提交属于主页维护过程记录，不作为独立公开成果。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABStmB_g",
@@ -157,7 +173,9 @@
     "author": "zshebjtzs",
     "number": 124,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "仅将已合并的共享地图与渲染修复同步到 neural-ai 长期分支，没有新增独立产品能力；由原始功能 PR 覆盖。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABYNmbag",
@@ -173,7 +191,9 @@
     "author": "zshebjtzs",
     "number": 123,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "修复全局页面溢出、地图主题色、浮动边界裁剪与命中检测；有回归测试，属于 Bio-Digital 视觉系统的基础修复，普通归档。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABYGuXcQ",
@@ -189,7 +209,9 @@
     "author": "zshebjtzs",
     "number": 122,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "仅同步既有视觉系统成果到 neural-ai 分支，没有新增独立产品能力；由原始视觉 PR 覆盖。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABYGsP-A",
@@ -205,7 +227,9 @@
     "author": "zshebjtzs",
     "number": 121,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "完成系统主题、主题持久化及 Canvas 主题切换，并补充自动化覆盖；视觉系统的后续收尾交付，普通归档。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABYGhXdw",
@@ -221,7 +245,9 @@
     "author": "zshebjtzs",
     "number": 120,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "完成战斗动效、减少动态效果偏好、对局与产品界面统一；属于视觉升级 V3–V5 的重要实现，普通归档。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABYFcHUQ",
@@ -237,7 +263,9 @@
     "author": "zshebjtzs",
     "number": 119,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "建立 Bio-Digital 地图表面、浮动边界和游戏对象视觉基础，同时保持逻辑地图与规则不变；作为视觉系统核心实现，普通归档。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABYFSC-A",
@@ -253,7 +281,9 @@
     "author": "zshebjtzs",
     "number": 118,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "建立共享品牌 Logo、资源管理规范与 Light/Dark 设计令牌，并加入构建资源验证；是后续视觉升级的工程基础，普通归档。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABYD3XKg",
@@ -269,7 +299,9 @@
     "author": "zshebjtzs",
     "number": 116,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "建立 Bio-Digital 视觉设计基线，覆盖色彩、地图、对象、动效和逻辑/渲染边界；属于设计文档交付，不单独占精选位。"
   },
   {
     "id": "commit:62d7a4c99ed8106ccdeeb1d3def56023f6be52c3",
@@ -284,7 +316,9 @@
     "updated_at": "2026-12-18T10:34:58.000Z",
     "author": "zshebjtzs",
     "sha": "62d7a4c99ed8106ccdeeb1d3def56023f6be52c3",
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "个人主页视觉与统计刷新提交属于主页维护过程记录，不作为独立公开成果。"
   },
   {
     "id": "commit:33b5ea936ee4b7d27a4d2d53c5dfb6919979e115",
@@ -1269,7 +1303,9 @@
     "author": "zshebjtzs",
     "number": 83,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "为 OI 模拟器建立省级组织、地市考点与赛事考点分配网络，包含容量校验、存档迁移和执行前约束；作为 M3.12 独立领域能力进入普通归档，保留 M3.15 既有精选。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWToRUA",
@@ -1323,7 +1359,9 @@
     "author": "zshebjtzs",
     "number": 77,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "与 PR #74/#75 属于同一历史存档兼容门禁能力在 neural-ai 分支的集成同步；不重复归档。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWTXhVw",
@@ -1339,7 +1377,9 @@
     "author": "zshebjtzs",
     "number": 75,
     "merged": false,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "已关闭的重复实现分支；同一兼容门禁由 PR #74 与 #77 覆盖。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWTehQw",
@@ -1355,7 +1395,9 @@
     "author": "zshebjtzs",
     "number": 76,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "仅同步 develop-2.0 的存档兼容门禁到 neural-ai 分支，不构成独立成果。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWTQhYA",
@@ -1371,7 +1413,9 @@
     "author": "zshebjtzs",
     "number": 74,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "建立历史存档兼容性评估门禁，区分可读取、可恢复、可回放与可用于训练四种保证，并以版本匹配和回归测试约束数据准入；普通归档。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWS5_7A",
@@ -1387,7 +1431,9 @@
     "author": "zshebjtzs",
     "number": 73,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "ignored",
+    "featured": false,
+    "review_note": "仅将既有存档迁移与兼容修复同步至 neural-ai 长期分支，没有新增独立能力。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWS5SLg",
@@ -1403,7 +1449,9 @@
     "author": "zshebjtzs",
     "number": 72,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "统一游戏加载与回放验证的旧存档迁移入口，保留来源版本并生成确定性迁移报告，补充多种历史存档兼容测试；普通归档。"
   },
   {
     "id": "PR_kwDOWHsYes8AAAABWSmVrw",
@@ -1419,7 +1467,9 @@
     "author": "zshebjtzs",
     "number": 81,
     "merged": true,
-    "review_status": "pending"
+    "review_status": "archived",
+    "featured": false,
+    "review_note": "将 CSP-J/S 从资格与报名台账推进到独立赛事经营实例，复用赛事引擎并建立执行、报告和财务结算闭环；属于 M3.11 重要领域交付，考虑既有 M3.15 精选，保留普通归档。"
   },
   {
     "id": "PR_kwDOTzbhR88AAAABWSdj3w",
