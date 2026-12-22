@@ -269,6 +269,19 @@ def build_page(lang, identity, focus, projects, records, milestones, stack, temp
     others = sorted([p for p in projects if p.get("visibility") == "other"], key=lambda p: p.get("order", 999))
     contributions = [a for a in records if a.get("type") in {"pull_request", "issue", "review"}]
     contributions.sort(key=lambda a: a.get("date") or a.get("updated_at") or "", reverse=True)
+    # Keep the recent contribution feed representative across projects during
+    # bursts of activity from a single repository.
+    balanced_contributions = []
+    repository_counts = {}
+    for activity in contributions:
+        repository = activity.get("repository") or "unknown"
+        if repository_counts.get(repository, 0) >= 3:
+            continue
+        balanced_contributions.append(activity)
+        repository_counts[repository] = repository_counts.get(repository, 0) + 1
+        if len(balanced_contributions) >= 8:
+            break
+    contributions = balanced_contributions
     highlights = [a for a in records if a.get("review_status") == "featured"]
     highlights.sort(key=lambda a: a.get("date") or a.get("updated_at") or "", reverse=True)
     milestone_items = sorted(milestones, key=lambda x: x.get("date", ""), reverse=True)
