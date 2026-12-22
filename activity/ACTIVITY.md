@@ -2,6 +2,102 @@
 
 仅收录已审核记录。
 
+## 2026-12-20 — [fix: allow Frontier roots to regrow after cascade destruction](https://github.com/zshebjtzs/tree-grow-game/pull/133)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+修复 Frontier 模式中根节点首条枝蔓遭连锁摧毁后无法再次生长的问题。同步调整权威规则、人类节点选择校验及 AI 候选生成与评估，并加入回归测试；保留普通生长距离限制，不改变 Classic、Quick 和 Single Trunk 的既有规则。
+
+> Frontier 根节点连锁摧毁后的再生规则修复，包含人类操作与 AI 候选生成回归测试；属于已交付模式的针对性缺陷修复，进入普通归档。
+
+## 2026-12-20 — [feat: add Campaign Stage 3 world evolution](https://github.com/zshebjtzs/tree-grow-game/pull/132)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+为 Campaign 增加苏醒期、活跃期、动荡期三个世界阶段，以及地脉喷涌、晶化蔓延、远古能源核心和坠落探测器四类事件。事件接入完整轮次结算、地图标记、事件面板与日志；CI 649 项测试及构建验证通过，完整对局人工测试仍待完成。
+
+> Campaign 世界演化系统加入三阶段与四类事件，并通过 649 项测试和构建验证；完整对局人工测试仍待完成，且属于 Campaign 的阶段性扩展，保留普通归档。
+
+## 2026-12-20 — [feat: integrate Campaign Stage 1 into the main game](https://github.com/zshebjtzs/tree-grow-game/pull/131)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+将 Campaign 作为正式模式接入 TreeGrow，采用 100 区域 Voronoi 地图，建立双方固定领土、动态影响与稳定控制状态，并实现完整轮次及源质收入。同步接入常规开局流程、对局界面和中英文规则文档；测试、生产构建、Pages 验证与 Windows 离线启动冒烟测试通过。
+
+> Campaign 正式接入主游戏，包含 100 区域地图、动态区域影响与稳定控制、完整轮次及源质经济，并通过测试、构建、Pages 和 Windows 离线启动验证；作为独立游戏模式交付，列为代表性成果。
+
+## 2026-12-19 — [feat: add adaptive world map and interaction](https://github.com/zshebjtzs/tree-grow-game/pull/130)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+建立按区域数量自适应的地图尺寸与默认视口系统，调整 Canvas/offscreen 渲染、地图边界和命中坐标变换，并提供完整地图适配与恢复默认视图。后续修复将 Canvas 固定在视口中心，确保大地图平移范围对称。621 项测试及构建、Pages、Windows Smoke Test 通过。
+
+> 完成自适应地图尺寸与视口交互，修复大地图下视口中心定位；621 项测试及构建、Pages、Windows Smoke Test 通过，普通归档。
+
+## 2026-12-19 — [feat: implement Single Trunk mode](https://github.com/zshebjtzs/tree-grow-game/pull/128)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+实现 Single Trunk 独立模式：每方三个独立根系、禁止分叉、根节点一次额外耐久与冻结、对向边界基地选择，并接入 AI、存档、回放和对局生命周期。
+
+> 完整交付 Single Trunk 独立模式，覆盖规则、AI、存档与回放；普通归档以维持主页项目间平衡。
+
+## 2026-12-19 — [feat: implement Frontier mode gameplay](https://github.com/zshebjtzs/tree-grow-game/pull/127)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+完整实现 Frontier 边境争夺模式：基于地图拓扑划分双方领土与中立区，动态计算区域分数，支持中央争夺点、固定棋钟、专用 AI、存档读档和回放验证，并完成产品界面集成。CI 574 项测试、生产构建、Pages 验证及 Windows 离线启动冒烟测试通过。
+
+> Frontier 模式完成规则、领土计分、AI、持久化、回放与产品集成；574 项测试及 Windows 离线冒烟测试通过，列为精选。
+
+## 2026-12-19 — [fix: remove page overflow and align organic map rendering](https://github.com/zshebjtzs/tree-grow-game/pull/123)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+修复应用级页面溢出，建立独立地图主题令牌，并将有机浮动边界统一应用于地图、区域、边、标签和节点层；指针命中检测与可见边界保持一致。新增渲染回归测试，不改变地图生成、拓扑或游戏规则。
+
+> 修复页面溢出、地图主题色、边界裁剪与命中检测；作为视觉系统基础修复普通归档。
+
+## 2026-12-18 — [feat: complete visual brand and theme system](https://github.com/zshebjtzs/tree-grow-game/pull/121)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+完成 V6/V7 品牌与主题系统：复用统一几何拓扑 Logo，增加 System 主题偏好、操作系统主题跟随、设置持久化及对局/回放 Canvas 主题刷新，并补充自动化覆盖与视觉 QA 清单。
+
+> 完成系统主题、偏好持久化及 Canvas 主题切换；作为视觉系统收尾普通归档。
+
+## 2026-12-18 — [feat: complete visual motion and interface upgrades](https://github.com/zshebjtzs/tree-grow-game/pull/120)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+完成视觉升级 V3–V5：加入沿既有图结构呈现的战斗动效、堡垒装配反馈、减少动态效果偏好，并统一对局、菜单、教程、结算、回放和设置界面的视觉层级。保持规则、AI 决策、存档格式和对局结果不变。
+
+> 完成战斗动效、减少动态效果偏好及对局/产品界面统一；作为视觉升级 V3–V5 普通归档。
+
+## 2026-12-18 — [feat: redesign map surface and game object visuals](https://github.com/zshebjtzs/tree-grow-game/pull/119)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+建立 Bio-Digital 视觉基础：地图表面渐变、区域材质差异、浮动有机边界，以及根节点、堡垒、叶片和普通分叉的对象视觉。通过逆变换保持指针坐标与逻辑 Voronoi 地图一致，不改变规则与地图拓扑。
+
+> 建立 Bio-Digital 地图表面、浮动边界和游戏对象视觉基础，保持逻辑地图与规则不变；普通归档。
+
+## 2026-12-18 — [feat: establish asset management and design tokens](https://github.com/zshebjtzs/tree-grow-game/pull/118)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+建立统一品牌 SVG 与资源引用入口，补充素材来源和替换规范，并集中定义 Light/Dark 设计令牌。扩展 Pages 构建验证与资源引用自动化测试，保持 JavaScript 技术栈和离线构建兼容。
+
+> 建立共享品牌资源、资源管理规范与 Light/Dark 设计令牌，并加入构建验证；普通归档。
+
+## 2026-12-18 — [文档：建立 Bio-Digital 数字生态视觉设计基线](https://github.com/zshebjtzs/tree-grow-game/pull/116)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+建立 TreeGrow Bio-Digital 视觉设计基线，覆盖色彩系统、地图呈现、游戏对象、动态效果及视觉参考；明确渲染外轮廓与逻辑地图域、区域邻接关系的边界。
+
+> 建立 Bio-Digital 视觉设计基线，覆盖色彩、地图、对象、动效及逻辑/渲染边界；文档交付普通归档。
+
 ## 2026-12-14 — [refactor: decouple rule events from presentation](https://github.com/zshebjtzs/tree-grow-game/pull/103)
 
 **仓库：** zshebjtzs/tree-grow-game
@@ -81,6 +177,38 @@
 重构实时对局与回放工作区：采用以地图为中心的三栏布局，加入可折叠/拖动调整的侧栏、持久化布局偏好、上下文 HUD、回放缩放控制和自适应紧凑布局；同时支持键盘/指针调整及触屏平移、双指缩放。CI 与 Windows Smoke Test 均通过。PR 合并至 develop-2.0，尚未合并至 main；未修改游戏规则或 AI 行为。
 
 > 普通归档：较大规模的 UI/交互工程改造，有 CI 与 Windows 冒烟测试证据；作为 develop-2.0 阶段性成果保留，不提前表述为主分支发行。
+
+## 2026-12-12 — [【M3.12】省级赛事组织与考点网络](https://github.com/zshebjtzs/OI-association-simulator/pull/83)
+
+**仓库：** zshebjtzs/OI-association-simulator
+
+新增省级组织/特派员、地市承办考点和赛事考点分配台账，支持创建维护、赛事分配与概览查询。执行前校验考点启用状态、容量和地区需求分配，并通过 SaveFile v27 迁移保留历史数据边界。
+
+> 建立省级组织、地市考点与赛事考点分配网络，包含容量校验、存档迁移和执行前约束；保留普通归档。
+
+## 2026-12-12 — [feat: add historical save compatibility gate](https://github.com/zshebjtzs/tree-grow-game/pull/74)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+增加历史存档兼容性评估层，将可读取、位置可恢复、可回放和训练准入拆分为独立保证；训练数据必须明确匹配地图生成器与规则集版本，拒绝未知 schema、残缺历史和冲突元数据。
+
+> 建立历史存档兼容性评估门禁，区分可读取、可恢复、可回放与训练准入，并以版本匹配和回归测试约束数据准入；普通归档。
+
+## 2026-12-12 — [fix: unify legacy save migration and compatibility](https://github.com/zshebjtzs/tree-grow-game/pull/72)
+
+**仓库：** zshebjtzs/tree-grow-game
+
+修复普通存档加载中的玩家配置映射，并建立游戏加载与回放验证共享的 SaveMigration 入口。保留来源 schema/游戏/地图生成器/规则集版本，生成确定性迁移报告，并增加历史存档兼容性测试。
+
+> 统一游戏加载与回放验证的旧存档迁移入口，保留来源版本并生成确定性迁移报告，补充历史存档兼容测试；普通归档。
+
+## 2026-12-12 — [【M3.11】CSP-J/S 赛事实例化与执行闭环](https://github.com/zshebjtzs/OI-association-simulator/pull/81)
+
+**仓库：** zshebjtzs/OI-association-simulator
+
+将 CSP-J/S 初赛与复赛建模为独立赛事实例，复用既有赛事引擎，冻结需求预测，并串联报名资格、筹备、资源预留、人员排班、月度执行、赛后报告和财务结算。通过 SaveFile v26 迁移保留历史结果的实例关联边界。
+
+> 将 CSP-J/S 从资格与报名台账推进到独立赛事经营实例，复用赛事引擎并建立执行、报告和财务结算闭环；普通归档。
 
 ## 2026-12-12 — [feat: preserve raw save provenance in neural dataset imports](https://github.com/zshebjtzs/tree-grow-game/pull/78)
 

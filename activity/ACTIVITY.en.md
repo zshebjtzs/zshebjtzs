@@ -2,6 +2,102 @@
 
 Only reviewed records are included.
 
+## 2026-12-20 — [fix: allow Frontier roots to regrow after cascade destruction](https://github.com/zshebjtzs/tree-grow-game/pull/133)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Fixes Frontier root regrowth after the first branch is removed by cascade destruction. Updates authoritative rules, human node selection, and AI candidate generation/evaluation with regression coverage, while preserving ordinary growth-distance limits and other modes' behavior.
+
+> A targeted Frontier bug fix restoring root regrowth after cascade destruction, with regression coverage for human selection and AI candidate generation. Archived as a focused maintenance delivery.
+
+## 2026-12-20 — [feat: add Campaign Stage 3 world evolution](https://github.com/zshebjtzs/tree-grow-game/pull/132)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Adds three world phases and four event types to Campaign, integrated with full-round resolution, map markers, event panels, and logs. CI passed 649 tests and the production build; full-match playtesting remains pending.
+
+> Adds three world phases and four event types to Campaign. CI (649 tests) and build checks passed; full-match browser playtesting remains outstanding. Archived as a substantial but still-evolving Campaign extension.
+
+## 2026-12-20 — [feat: integrate Campaign Stage 1 into the main game](https://github.com/zshebjtzs/tree-grow-game/pull/131)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Integrates Campaign as a first-class TreeGrow mode with a 100-region Voronoi map, fixed home territories, dynamic influence and stable control, full-round progression, and source-essence income. Adds normal match setup, in-game UI, and bilingual rules documentation. Tests, production build, Pages verification, and Windows offline smoke test passed.
+
+> Integrates Campaign as a first-class game mode with a 100-region map, regional influence and stable control, full-round progression, and source-essence economy. Tests, production build, Pages verification, and Windows offline smoke test passed.
+
+## 2026-12-19 — [feat: add adaptive world map and interaction](https://github.com/zshebjtzs/tree-grow-game/pull/130)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Introduces region-count-adaptive world dimensions and viewport sizing, updates Canvas/offscreen rendering and hit-test transforms, and adds fit/reset behavior. A follow-up anchors the Canvas at the viewport center for symmetric panning on large maps. 621 tests and build, Pages, and Windows smoke checks passed.
+
+> Delivers region-count-adaptive map dimensions and viewport interaction, including a stable viewport-centered positioning fix. 621 tests and build, Pages, and Windows smoke checks passed.
+
+## 2026-12-19 — [feat: implement Single Trunk mode](https://github.com/zshebjtzs/tree-grow-game/pull/128)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Implements Single Trunk as an independent mode with three roots per side, no-branch rules, one extra root life with a freeze turn, opposite-edge base placement, and integration with AI, persistence, replay, and match lifecycle.
+
+> Adds the independent Single Trunk mode with no-branch rules, root durability, base placement, AI, persistence, and replay support. Archived to preserve a balanced profile.
+
+## 2026-12-19 — [feat: implement Frontier mode gameplay](https://github.com/zshebjtzs/tree-grow-game/pull/127)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Delivers Frontier mode with topology-based territories, neutral-region scoring, a central objective, fixed match clock, dedicated AI, persistence, replay validation, and product UI integration. CI passed 574 tests, production build, Pages verification, and Windows offline smoke test.
+
+> Delivers the Frontier mode across rules, territory scoring, AI, persistence, replay, and product integration. CI passed 574 tests and the Windows offline smoke test.
+
+## 2026-12-19 — [fix: remove page overflow and align organic map rendering](https://github.com/zshebjtzs/tree-grow-game/pull/123)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Fixes application-level overflow, adds independent map theme tokens, and applies the organic floating boundary consistently to map, region, edge, label, and node layers. Aligns pointer hit testing with the visible boundary and adds renderer regression tests without changing map generation, topology, or gameplay rules.
+
+> Fixes page overflow, map theme colors, organic-boundary clipping, and hit testing with regression coverage. Archived as a foundational Bio-Digital visual-system improvement.
+
+## 2026-12-18 — [feat: complete visual brand and theme system](https://github.com/zshebjtzs/tree-grow-game/pull/121)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Completes V6/V7 branding and theming: reuses the shared geometric topology logo, adds System theme preference and OS theme tracking, persists settings, refreshes live/replay Canvas presentation, and adds automated coverage and a visual QA checklist.
+
+> Completes system-theme support, preference persistence, and Canvas theme refresh with automated coverage. Archived as visual-system polish.
+
+## 2026-12-18 — [feat: complete visual motion and interface upgrades](https://github.com/zshebjtzs/tree-grow-game/pull/120)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Completes visual upgrade V3–V5 with graph-aligned combat motion, fortress assembly feedback, reduced-motion preference, and a unified visual hierarchy across matches, menus, tutorials, results, replays, and settings. Gameplay rules, AI decisions, save formats, and outcomes remain unchanged.
+
+> Adds combat motion, reduced-motion preferences, and a unified match/product interface. Archived as a substantial V3–V5 visual-system implementation.
+
+## 2026-12-18 — [feat: redesign map surface and game object visuals](https://github.com/zshebjtzs/tree-grow-game/pull/119)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Establishes Bio-Digital visual foundations with map-surface gradients, region material variation, a floating organic boundary, and distinct visuals for roots, fortresses, leaves, and branch junctions. Inverse coordinate transforms preserve alignment with the logical Voronoi map without changing gameplay or topology.
+
+> Establishes the Bio-Digital map surface, floating boundary, and game-object visual foundations while preserving logical map and gameplay semantics.
+
+## 2026-12-18 — [feat: establish asset management and design tokens](https://github.com/zshebjtzs/tree-grow-game/pull/118)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Adds a shared brand SVG and centralized asset reference, documents asset provenance and replacement rules, and centralizes Light/Dark design tokens. Extends Pages build validation and asset-reference tests while preserving the JavaScript stack and offline-build compatibility.
+
+> Establishes shared brand assets, asset-management guidelines, and Light/Dark design tokens with build-time asset verification.
+
+## 2026-12-18 — [Documentation: establish the Bio-Digital visual design baseline](https://github.com/zshebjtzs/tree-grow-game/pull/116)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Defines the TreeGrow Bio-Digital visual baseline across color, map presentation, game objects, motion, and visual references. Explicitly separates the rendered perimeter from the logical map domain and region adjacency. This is a documentation-only delivery and does not change map generation or gameplay semantics.
+
+> Documents the Bio-Digital visual baseline across color, map, objects, motion, and logical/rendering boundaries.
+
 ## 2026-12-14 — [Decouple rule events from presentation](https://github.com/zshebjtzs/tree-grow-game/pull/103)
 
 **Repository:** zshebjtzs/tree-grow-game
@@ -81,6 +177,38 @@ Adds configurable chess clocks to matches, integrating clock modes, persisted ti
 Reworks the live-match and replay screens into a map-centered workspace with collapsible, resizable sidebars, persistent layout preferences, a contextual HUD, replay zoom controls, and adaptive compact layouts. Adds pointer/keyboard resizing and touch pan/pinch gestures while preserving single-finger game interaction. CI and the Windows smoke test passed. Merged into develop-2.0, not main; game rules and AI behavior were unchanged.
 
 > Archived: a substantial UI and interaction refactor with CI and Windows smoke-test evidence. Preserved as a develop-2.0 milestone without implying a main-branch release.
+
+## 2026-12-12 — [M3.12: Provincial event organization and exam-site network](https://github.com/zshebjtzs/OI-association-simulator/pull/83)
+
+**Repository:** zshebjtzs/OI-association-simulator
+
+Adds records for provincial organizations, commissioners, city-level exam sites, and event-site assignments, with management and overview operations. Pre-execution checks validate site status, capacity, and regional demand allocation; SaveFile v27 migration preserves historical-data boundaries.
+
+> Introduces provincial organizations, city-level exam sites, and event-site assignments with capacity validation, save migration, and pre-execution constraints.
+
+## 2026-12-12 — [feat: add historical save compatibility gate](https://github.com/zshebjtzs/tree-grow-game/pull/74)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Adds a historical-save compatibility assessment layer separating readability, position restoration, replayability, and training eligibility. Training admission requires explicit map-generator and ruleset version matches and rejects unknown schemas, incomplete histories, and conflicting metadata.
+
+> Adds a historical-save compatibility gate separating readability, position restoration, replayability, and training eligibility, with explicit version checks and regression tests.
+
+## 2026-12-12 — [fix: unify legacy save migration and compatibility](https://github.com/zshebjtzs/tree-grow-game/pull/72)
+
+**Repository:** zshebjtzs/tree-grow-game
+
+Fixes player-configuration normalization and introduces a shared SaveMigration entry point for game loading and replay validation. Preserves source schema/game/map-generator/ruleset versions, emits deterministic migration reports, and adds legacy-save compatibility tests.
+
+> Unifies legacy-save migration for game loading and replay validation, preserves source-version metadata, emits deterministic migration reports, and adds compatibility coverage.
+
+## 2026-12-12 — [M3.11: CSP-J/S event instances and execution lifecycle](https://github.com/zshebjtzs/OI-association-simulator/pull/81)
+
+**Repository:** zshebjtzs/OI-association-simulator
+
+Models CSP-J/S preliminary and final rounds as independent event instances using the existing event engine. Freezes demand forecasts and connects eligibility, preparation, resource reservation, staffing, monthly execution, post-event reports, and financial settlement. SaveFile v26 migration preserves historical instance-linkage boundaries.
+
+> Turns CSP-J/S from eligibility and registration records into independent event instances using the existing event engine, with execution, reporting, and financial-settlement flows.
 
 ## 2026-12-12 — [Preserve raw-save provenance in neural dataset imports](https://github.com/zshebjtzs/tree-grow-game/pull/78)
 
